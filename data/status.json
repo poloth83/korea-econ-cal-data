@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T02:15:46.262Z",
-  "manifestUpdatedAt": "2026-11-29T02:15:41.431Z",
+  "generatedAt": "2026-11-29T07:37:48.972Z",
+  "manifestUpdatedAt": "2026-11-29T07:37:43.405Z",
   "agencies": {
     "bok": {
       "filename": "bok.ics",
@@ -25,7 +25,7 @@
     },
     "fed": {
       "filename": "fed.ics",
-      "uploadedAt": "2026-11-29T02:15:41.431Z",
+      "uploadedAt": "2026-11-29T07:37:43.405Z",
       "available": true
     },
     "kostat": {
@@ -35,7 +35,7 @@
     }
   },
   "sync": {
-    "generatedAt": "2026-11-29T02:15:41.431Z",
+    "generatedAt": "2026-11-29T07:37:43.405Z",
     "window": {
       "start": "2025-10-29",
       "end": "2027-05-28"
@@ -115,15 +115,15 @@
   },
   "verification": {
     "forexFactory": {
-      "generatedAt": "2026-11-29T02:15:45.837Z",
+      "generatedAt": "2026-11-29T07:37:48.757Z",
       "status": "ok",
       "verificationSkippedReason": null,
       "counts": {
-        "forexFactoryHighUsd": 6,
+        "forexFactoryHighUsd": 8,
         "appFedEvents": 498,
-        "checked": 4,
+        "checked": 7,
         "mismatches": 0,
-        "ignored": 2
+        "ignored": 1
       },
       "feedErrors": []
     }
