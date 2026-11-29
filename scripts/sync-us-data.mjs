@@ -48,7 +48,7 @@ const FOMC_MEETINGS = [
   { year: 2027, meeting: '7월',  decisionUtc: '2027-07-28T18:00:00Z', pressConf: false },
   { year: 2027, meeting: '9월',  decisionUtc: '2027-09-15T18:00:00Z', pressConf: true },
   { year: 2027, meeting: '10월', decisionUtc: '2027-10-27T18:00:00Z', pressConf: false },
-  { year: 2027, meeting: '12월', decisionUtc: '2027-12-08T19:00:00Z', pressConf: true },
+  { year: 2027, meeting: '11월', decisionUtc: '2027-11-17T19:00:00Z', pressConf: true },
 ];
 
 // 미시간대 소비자심리 공식 발표일 (데이터 월 → [예비, 확정]).
