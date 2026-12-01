@@ -18,24 +18,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fed_speech_2025-10-30_30_SpeechViceChairforSuperv@korea-econ-cal-data
-DTSTAMP:20251030T135500Z
-DTSTART;TZID=Asia/Seoul:20251030T225500
-DTEND;TZID=Asia/Seoul:20251030T235500
-SUMMARY:Bowman 연설
-DESCRIPTION:At the Economic Growth and Regulatory Paperwork Reduction Act Outreach Meeting (via pre-recorded video) · 9:55 a.m. ET · Speech - Vice Chair for Supervision Michelle W. Bowman
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:umich_final_2025-10-31@korea-econ-cal-data
-DTSTAMP:20251031T140000Z
-DTSTART;TZID=Asia/Seoul:20251031T230000
-DTEND;TZID=Asia/Seoul:20251101T000000
-SUMMARY:미시간대 소비자심리 (확정)
-DESCRIPTION:University of Michigan Surveys of Consumers (Final) · 10:00 ET · 추정
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:moef-2025-11-03-ly8rfx@korea-econ-cal-data
 DTSTAMP:20251103T020000Z
 DTSTART;TZID=Asia/Seoul:20251103T110000

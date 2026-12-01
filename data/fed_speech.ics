@@ -15,15 +15,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fed_speech_2025-10-30_30_SpeechViceChairforSuperv@korea-econ-cal-data
-DTSTAMP:20251030T135500Z
-DTSTART;TZID=Asia/Seoul:20251030T225500
-DTEND;TZID=Asia/Seoul:20251030T235500
-SUMMARY:Bowman 연설
-DESCRIPTION:At the Economic Growth and Regulatory Paperwork Reduction Act Outreach Meeting (via pre-recorded video) · 9:55 a.m. ET · Speech - Vice Chair for Supervision Michelle W. Bowman
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:fed_speech_2025-11-03_3_SpeechGovernorLisaDCook@korea-econ-cal-data
 DTSTAMP:20251103T190000Z
 DTSTART;TZID=Asia/Seoul:20251104T040000
