@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T09:58:34.744Z",
+  "generatedAt": "2026-12-02T16:44:30.323Z",
   "manifestUpdatedAt": "2026-12-01T09:58:30.158Z",
   "agencies": {
     "bok": {
@@ -64,10 +64,10 @@
     "manifestChanged": true
   },
   "koreaSync": {
-    "generatedAt": "2026-12-01T09:52:35.213Z",
+    "generatedAt": "2026-12-02T16:44:06.587Z",
     "window": {
-      "start": "2025-11-01",
-      "end": "2027-05-30"
+      "start": "2025-11-02",
+      "end": "2027-05-31"
     },
     "sources": {
       "kostat": {
@@ -84,7 +84,7 @@
       "bok": {
         "success": true,
         "count": 193,
-        "changed": true,
+        "changed": false,
         "skippedWrite": false,
         "filename": "bok.ics",
         "meta": {
@@ -111,7 +111,7 @@
         "error": null
       }
     },
-    "manifestChanged": true
+    "manifestChanged": false
   },
   "verification": {
     "forexFactory": {
