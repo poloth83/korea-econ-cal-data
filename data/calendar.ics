@@ -18,42 +18,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:spg_mfg_final_2025-11-03@korea-econ-cal-data
-DTSTAMP:20251103T144500Z
-DTSTART;TZID=Asia/Seoul:20251103T234500
-DTEND;TZID=Asia/Seoul:20251104T004500
-SUMMARY:S&P 글로벌 제조업 PMI (확정)
-DESCRIPTION:S&P Global US Manufacturing PMI Final · 9:45 ET
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:ism_mfg_2025-11-03@korea-econ-cal-data
-DTSTAMP:20251103T150000Z
-DTSTART;TZID=Asia/Seoul:20251104T000000
-DTEND;TZID=Asia/Seoul:20251104T010000
-SUMMARY:미국 ISM 제조업 PMI
-DESCRIPTION:ISM Manufacturing PMI · 10:00 ET · 매월 1번째 영업일
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-03_3_SpeechGovernorLisaDCook@korea-econ-cal-data
-DTSTAMP:20251103T190000Z
-DTSTART;TZID=Asia/Seoul:20251104T040000
-DTEND;TZID=Asia/Seoul:20251104T050000
-SUMMARY:Cook 연설
-DESCRIPTION:At Federal Reserve Governor Lisa Cook: The Outlook for the Economy and Monetary Policy\, Washington\, D.C. · 2:00 p.m. ET · Speech - Governor Lisa D. Cook
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:qra_be_2025-11-03@korea-econ-cal-data
-DTSTAMP:20251103T200000Z
-DTSTART;TZID=Asia/Seoul:20251104T050000
-DTEND;TZID=Asia/Seoul:20251104T060000
-SUMMARY:QRA — 분기 차입 추정치
-DESCRIPTION:Treasury Quarterly Borrowing Estimate · 15:00 ET
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:fed_speech_2025-11-04_4_DiscussionViceChairforSu@korea-econ-cal-data
 DTSTAMP:20251104T113500Z
 DTSTART;TZID=Asia/Seoul:20251104T203500
@@ -8665,6 +8629,24 @@ DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결
 LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
+UID:fed_speech_2026-12-11_11_DiscussionGovernorChrist@korea-econ-cal-data
+DTSTAMP:20261211T190000Z
+DTSTART;TZID=Asia/Seoul:20261212T040000
+DTEND;TZID=Asia/Seoul:20261212T050000
+SUMMARY:Waller 토론
+DESCRIPTION:At the Atlantic Council&#39\;s 2026 Transatlantic Forum on GeoEconomics\, Miami\, Fla. · 2:00 p.m. ET · Discussion - Governor Christopher J. Waller
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:fed_speech_2026-12-11_11_SpeechGovernorLisaDCook@korea-econ-cal-data
+DTSTAMP:20261211T191500Z
+DTSTART;TZID=Asia/Seoul:20261212T041500
+DTEND;TZID=Asia/Seoul:20261212T051500
+SUMMARY:Cook 연설
+DESCRIPTION:At A Conversation with Governor Lisa D. Cook hosted by the New York Association for Business Economics (NYABE)\, New York\, N.Y. · 2:15 p.m. ET · Speech - Governor Lisa D. Cook
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:moef-2026-12-14-cxvxis@korea-econ-cal-data
 DTSTAMP:20261214T020000Z
 DTSTART;TZID=Asia/Seoul:20261214T110000
@@ -11289,6 +11271,15 @@ DTSTART;TZID=Asia/Seoul:20270601T230000
 DTEND;TZID=Asia/Seoul:20270602T000000
 SUMMARY:미국 ISM 제조업 PMI
 DESCRIPTION:ISM Manufacturing PMI · 10:00 ET · 매월 1번째 영업일
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:adp_nfp_2027-06-02@korea-econ-cal-data
+DTSTAMP:20270602T121500Z
+DTSTART;TZID=Asia/Seoul:20270602T211500
+DTEND;TZID=Asia/Seoul:20270602T221500
+SUMMARY:미국 ADP 민간고용
+DESCRIPTION:ADP National Employment Report · 8:15 ET · 고용지표(NFP) 직전 수요일
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT

@@ -15,15 +15,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fed_speech_2025-11-03_3_SpeechGovernorLisaDCook@korea-econ-cal-data
-DTSTAMP:20251103T190000Z
-DTSTART;TZID=Asia/Seoul:20251104T040000
-DTEND;TZID=Asia/Seoul:20251104T050000
-SUMMARY:Cook 연설
-DESCRIPTION:At Federal Reserve Governor Lisa Cook: The Outlook for the Economy and Monetary Policy\, Washington\, D.C. · 2:00 p.m. ET · Speech - Governor Lisa D. Cook
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:fed_speech_2025-11-04_4_DiscussionViceChairforSu@korea-econ-cal-data
 DTSTAMP:20251104T113500Z
 DTSTART;TZID=Asia/Seoul:20251104T203500
@@ -1290,6 +1281,24 @@ DTSTART;TZID=Asia/Seoul:20261202T000000
 DTEND;TZID=Asia/Seoul:20261202T010000
 SUMMARY:Bowman 증언
 DESCRIPTION:Before the U.S. House Financial Services Committee · 10:00 a.m. ET · Testimony - Vice Chair for Supervision Michelle W. Bowman
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:fed_speech_2026-12-11_11_DiscussionGovernorChrist@korea-econ-cal-data
+DTSTAMP:20261211T190000Z
+DTSTART;TZID=Asia/Seoul:20261212T040000
+DTEND;TZID=Asia/Seoul:20261212T050000
+SUMMARY:Waller 토론
+DESCRIPTION:At the Atlantic Council&#39\;s 2026 Transatlantic Forum on GeoEconomics\, Miami\, Fla. · 2:00 p.m. ET · Discussion - Governor Christopher J. Waller
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:fed_speech_2026-12-11_11_SpeechGovernorLisaDCook@korea-econ-cal-data
+DTSTAMP:20261211T191500Z
+DTSTART;TZID=Asia/Seoul:20261212T041500
+DTEND;TZID=Asia/Seoul:20261212T051500
+SUMMARY:Cook 연설
+DESCRIPTION:At A Conversation with Governor Lisa D. Cook hosted by the New York Association for Business Economics (NYABE)\, New York\, N.Y. · 2:15 p.m. ET · Speech - Governor Lisa D. Cook
 LOCATION:United States
 END:VEVENT
 END:VCALENDAR
