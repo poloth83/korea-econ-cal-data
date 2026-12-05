@@ -15,15 +15,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fed_speech_2025-11-04_4_DiscussionViceChairforSu@korea-econ-cal-data
-DTSTAMP:20251104T113500Z
-DTSTART;TZID=Asia/Seoul:20251104T203500
-DTEND;TZID=Asia/Seoul:20251104T213500
-SUMMARY:Bowman 토론
-DESCRIPTION:At the 2025 Santander International Banking Conference\, Madrid\, Spain · 6:35 a.m. ET · Discussion - Vice Chair for Supervision Michelle W. Bowman
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:fed_speech_2025-11-06_6_DiscussionGovernorMichae@korea-econ-cal-data
 DTSTAMP:20251106T160000Z
 DTSTART;TZID=Asia/Seoul:20251107T010000
