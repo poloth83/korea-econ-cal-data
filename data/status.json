@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T10:41:32.788Z",
+  "generatedAt": "2026-12-05T02:51:33.496Z",
   "manifestUpdatedAt": "2026-12-04T10:41:22.301Z",
   "agencies": {
     "bok": {
@@ -64,10 +64,10 @@
     "manifestChanged": true
   },
   "koreaSync": {
-    "generatedAt": "2026-12-04T10:36:29.506Z",
+    "generatedAt": "2026-12-05T02:51:15.897Z",
     "window": {
-      "start": "2025-11-04",
-      "end": "2027-06-02"
+      "start": "2025-11-05",
+      "end": "2027-06-03"
     },
     "sources": {
       "kostat": {
@@ -102,7 +102,7 @@
       "moef": {
         "success": true,
         "count": 102,
-        "changed": true,
+        "changed": false,
         "skippedWrite": false,
         "filename": "moef.ics",
         "meta": {
@@ -111,7 +111,7 @@
         "error": null
       }
     },
-    "manifestChanged": true
+    "manifestChanged": false
   },
   "verification": {
     "forexFactory": {
