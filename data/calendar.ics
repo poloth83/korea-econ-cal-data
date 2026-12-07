@@ -18,33 +18,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:challenger_2025-11-06@korea-econ-cal-data
-DTSTAMP:20251106T123000Z
-DTSTART;TZID=Asia/Seoul:20251106T213000
-DTEND;TZID=Asia/Seoul:20251106T223000
-SUMMARY:미국 챌린저 감원계획
-DESCRIPTION:Challenger Job Cut Report · 7:30 ET
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-06_6_DiscussionGovernorMichae@korea-econ-cal-data
-DTSTAMP:20251106T160000Z
-DTSTART;TZID=Asia/Seoul:20251107T010000
-DTEND;TZID=Asia/Seoul:20251107T020000
-SUMMARY:Barr 토론
-DESCRIPTION:At a Conversation with Governor Michael S. Barr\, hosted by Fed Communities (Virtual) · 11:00 a.m. ET · Discussion - Governor Michael S. Barr
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-06_6_DiscussionGovernorChrist@korea-econ-cal-data
-DTSTAMP:20251106T203000Z
-DTSTART;TZID=Asia/Seoul:20251107T053000
-DTEND;TZID=Asia/Seoul:20251107T063000
-SUMMARY:Waller 토론
-DESCRIPTION:At the Bank of Canada 2025 Annual Economic Conference\, Ottawa\, Canada · 3:30 p.m. ET · Discussion - Governor Christopher J. Waller
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:fed_speech_2025-11-07_7_SpeechViceChairPhilipNJe@korea-econ-cal-data
 DTSTAMP:20251107T120000Z
 DTSTART;TZID=Asia/Seoul:20251107T210000
