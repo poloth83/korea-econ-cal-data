@@ -18,24 +18,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fed_speech_2025-11-07_7_SpeechViceChairPhilipNJe@korea-econ-cal-data
-DTSTAMP:20251107T120000Z
-DTSTART;TZID=Asia/Seoul:20251107T210000
-DTEND;TZID=Asia/Seoul:20251107T220000
-SUMMARY:Jefferson 연설
-DESCRIPTION:At Euro20+\, Frankfurt am Main\, Germany · 7:00 a.m. ET · Speech - Vice Chair Philip N. Jefferson
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-07_7_SpeechGovernorStephenIMi@korea-econ-cal-data
-DTSTAMP:20251107T200000Z
-DTSTART;TZID=Asia/Seoul:20251108T050000
-DTEND;TZID=Asia/Seoul:20251108T060000
-SUMMARY:Miran 연설
-DESCRIPTION:At the BCVC Summit 2025\, New York\, N.Y. · 3:00 p.m. ET · Speech - Governor Stephen I. Miran
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:moef-2025-11-10-1rmu37u@korea-econ-cal-data
 DTSTAMP:20251110T020000Z
 DTSTART;TZID=Asia/Seoul:20251110T110000
@@ -9225,6 +9207,15 @@ DESCRIPTION:Challenger Job Cut Report · 7:30 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:fred_180_2027-01-07@korea-econ-cal-data
+DTSTAMP:20270107T133000Z
+DTSTART;TZID=Asia/Seoul:20270107T223000
+DTEND;TZID=Asia/Seoul:20270107T233000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-4-week-bill-2027-01-07@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270107T163000Z
@@ -9351,6 +9342,15 @@ DESCRIPTION:한국은행 금융통화위원회 · 기준금리 결정 발표 통
 LOCATION:Bank of Korea
 END:VEVENT
 BEGIN:VEVENT
+UID:fred_180_2027-01-14@korea-econ-cal-data
+DTSTAMP:20270114T133000Z
+DTSTART;TZID=Asia/Seoul:20270114T223000
+DTEND;TZID=Asia/Seoul:20270114T233000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-4-week-bill-2027-01-14@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270114T163000Z
@@ -9429,6 +9429,15 @@ SUMMARY:미국 20년 본드 입찰 (재발행)
 DESCRIPTION:발표 2027-01-14 · 결제 2027-01-22 · 13:00 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:fred_180_2027-01-21@korea-econ-cal-data
+DTSTAMP:20270121T133000Z
+DTSTART;TZID=Asia/Seoul:20270121T223000
+DTEND;TZID=Asia/Seoul:20270121T233000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-4-week-bill-2027-01-21@korea-econ-cal-data
@@ -9555,6 +9564,15 @@ DTSTART;TZID=Asia/Seoul:20270128T040000
 DTEND;TZID=Asia/Seoul:20270128T050000
 SUMMARY:FOMC 1월 금리결정
 DESCRIPTION:Fed 공식 일정 · 14:00 ET (KST 기준 다음날 04:00)
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:fred_180_2027-01-28@korea-econ-cal-data
+DTSTAMP:20270128T133000Z
+DTSTART;TZID=Asia/Seoul:20270128T223000
+DTEND;TZID=Asia/Seoul:20270128T233000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
@@ -9709,6 +9727,15 @@ DESCRIPTION:Challenger Job Cut Report · 7:30 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:fred_180_2027-02-04@korea-econ-cal-data
+DTSTAMP:20270204T133000Z
+DTSTART;TZID=Asia/Seoul:20270204T223000
+DTEND;TZID=Asia/Seoul:20270204T233000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-4-week-bill-2027-02-04@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270204T163000Z
@@ -9787,6 +9814,15 @@ SUMMARY:미국 10년 노트 입찰
 DESCRIPTION:발표 2027-02-03 · 결제 2027-02-16 · 13:00 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:fred_180_2027-02-11@korea-econ-cal-data
+DTSTAMP:20270211T133000Z
+DTSTART;TZID=Asia/Seoul:20270211T223000
+DTEND;TZID=Asia/Seoul:20270211T233000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-4-week-bill-2027-02-11@korea-econ-cal-data
@@ -9886,6 +9922,15 @@ SUMMARY:미국 20년 본드 입찰
 DESCRIPTION:발표 2027-02-11 · 결제 2027-03-01 · 13:00 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:fred_180_2027-02-18@korea-econ-cal-data
+DTSTAMP:20270218T133000Z
+DTSTART;TZID=Asia/Seoul:20270218T223000
+DTEND;TZID=Asia/Seoul:20270218T233000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-4-week-bill-2027-02-18@korea-econ-cal-data
@@ -10004,6 +10049,15 @@ DTEND;TZID=Asia/Seoul:20270225T102000
 SUMMARY:[BOK] 금통위 통화정책방향 결정회의 (기준금리)
 DESCRIPTION:한국은행 금융통화위원회 · 기준금리 결정 발표 통상 09:45~10:00 · 총재 기자간담회 11:10
 LOCATION:Bank of Korea
+END:VEVENT
+BEGIN:VEVENT
+UID:fred_180_2027-02-25@korea-econ-cal-data
+DTSTAMP:20270225T133000Z
+DTSTART;TZID=Asia/Seoul:20270225T223000
+DTEND;TZID=Asia/Seoul:20270225T233000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-4-week-bill-2027-02-25@korea-econ-cal-data
@@ -10148,6 +10202,15 @@ DESCRIPTION:Challenger Job Cut Report · 7:30 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:fred_180_2027-03-04@korea-econ-cal-data
+DTSTAMP:20270304T133000Z
+DTSTART;TZID=Asia/Seoul:20270304T223000
+DTEND;TZID=Asia/Seoul:20270304T233000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-4-week-bill-2027-03-04@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270304T163000Z
@@ -10226,6 +10289,15 @@ SUMMARY:미국 10년 노트 입찰 (재발행)
 DESCRIPTION:발표 2027-03-04 · 결제 2027-03-15 · 13:00 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:fred_180_2027-03-11@korea-econ-cal-data
+DTSTAMP:20270311T133000Z
+DTSTART;TZID=Asia/Seoul:20270311T223000
+DTEND;TZID=Asia/Seoul:20270311T233000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-4-week-bill-2027-03-11@korea-econ-cal-data
@@ -10345,6 +10417,15 @@ DESCRIPTION:Fed 공식 일정 · 14:00 ET (KST 기준 다음날 03:00)
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:fred_180_2027-03-18@korea-econ-cal-data
+DTSTAMP:20270318T123000Z
+DTSTART;TZID=Asia/Seoul:20270318T213000
+DTEND;TZID=Asia/Seoul:20270318T223000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-4-week-bill-2027-03-18@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270318T153000Z
@@ -10454,6 +10535,15 @@ DESCRIPTION:한국은행 금융통화위원회 · 금융안정 상황 점검 회
 LOCATION:Bank of Korea
 END:VEVENT
 BEGIN:VEVENT
+UID:fred_180_2027-03-25@korea-econ-cal-data
+DTSTAMP:20270325T123000Z
+DTSTART;TZID=Asia/Seoul:20270325T213000
+DTEND;TZID=Asia/Seoul:20270325T223000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:umich_final_2027-03-25@korea-econ-cal-data
 DTSTAMP:20270325T140000Z
 DTSTART;TZID=Asia/Seoul:20270325T230000
@@ -10548,6 +10638,15 @@ DTSTART;TZID=Asia/Seoul:20270401T203000
 DTEND;TZID=Asia/Seoul:20270401T213000
 SUMMARY:미국 챌린저 감원계획
 DESCRIPTION:Challenger Job Cut Report · 7:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:fred_180_2027-04-01@korea-econ-cal-data
+DTSTAMP:20270401T123000Z
+DTSTART;TZID=Asia/Seoul:20270401T213000
+DTEND;TZID=Asia/Seoul:20270401T223000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
@@ -10654,6 +10753,15 @@ SUMMARY:미국 17주 T-Bill 입찰
 DESCRIPTION:발표 2027-04-06 · 결제 2027-04-13 · 11:30 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:fred_180_2027-04-08@korea-econ-cal-data
+DTSTAMP:20270408T123000Z
+DTSTART;TZID=Asia/Seoul:20270408T213000
+DTEND;TZID=Asia/Seoul:20270408T223000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-4-week-bill-2027-04-08@korea-econ-cal-data
@@ -10792,6 +10900,15 @@ DESCRIPTION:4월 FOMC 회의 14일 전 (수요일) · 14:00 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:fred_180_2027-04-15@korea-econ-cal-data
+DTSTAMP:20270415T123000Z
+DTSTART;TZID=Asia/Seoul:20270415T213000
+DTEND;TZID=Asia/Seoul:20270415T223000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-4-week-bill-2027-04-15@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270415T153000Z
@@ -10860,6 +10977,15 @@ SUMMARY:미국 20년 본드 입찰 (재발행)
 DESCRIPTION:발표 2027-04-15 · 결제 2027-04-23 · 13:00 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:fred_180_2027-04-22@korea-econ-cal-data
+DTSTAMP:20270422T123000Z
+DTSTART;TZID=Asia/Seoul:20270422T213000
+DTEND;TZID=Asia/Seoul:20270422T223000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-4-week-bill-2027-04-22@korea-econ-cal-data
@@ -11008,6 +11134,15 @@ DESCRIPTION:Fed 공식 일정 · 14:00 ET (KST 기준 다음날 03:00)
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:fred_180_2027-04-29@korea-econ-cal-data
+DTSTAMP:20270429T123000Z
+DTSTART;TZID=Asia/Seoul:20270429T213000
+DTEND;TZID=Asia/Seoul:20270429T223000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-4-week-bill-2027-04-29@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270429T153000Z
@@ -11130,12 +11265,39 @@ DESCRIPTION:Challenger Job Cut Report · 7:30 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:fred_180_2027-05-06@korea-econ-cal-data
+DTSTAMP:20270506T123000Z
+DTSTART;TZID=Asia/Seoul:20270506T213000
+DTEND;TZID=Asia/Seoul:20270506T223000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:umich_prelim_2027-05-07@korea-econ-cal-data
 DTSTAMP:20270507T140000Z
 DTSTART;TZID=Asia/Seoul:20270507T230000
 DTEND;TZID=Asia/Seoul:20270508T000000
 SUMMARY:미시간대 소비자심리 (예비)
 DESCRIPTION:University of Michigan Surveys of Consumers (Preliminary) · 10:00 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:fred_180_2027-05-13@korea-econ-cal-data
+DTSTAMP:20270513T123000Z
+DTSTART;TZID=Asia/Seoul:20270513T213000
+DTEND;TZID=Asia/Seoul:20270513T223000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:fred_180_2027-05-20@korea-econ-cal-data
+DTSTAMP:20270520T123000Z
+DTSTART;TZID=Asia/Seoul:20270520T213000
+DTEND;TZID=Asia/Seoul:20270520T223000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
@@ -11175,6 +11337,15 @@ DESCRIPTION:한국은행 금융통화위원회 · 기준금리 결정 발표 통
 LOCATION:Bank of Korea
 END:VEVENT
 BEGIN:VEVENT
+UID:fred_180_2027-05-27@korea-econ-cal-data
+DTSTAMP:20270527T123000Z
+DTSTART;TZID=Asia/Seoul:20270527T213000
+DTEND;TZID=Asia/Seoul:20270527T223000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:spg_mfg_final_2027-06-01@korea-econ-cal-data
 DTSTAMP:20270601T134500Z
 DTSTART;TZID=Asia/Seoul:20270601T224500
@@ -11208,6 +11379,15 @@ DTSTART;TZID=Asia/Seoul:20270603T203000
 DTEND;TZID=Asia/Seoul:20270603T213000
 SUMMARY:미국 챌린저 감원계획
 DESCRIPTION:Challenger Job Cut Report · 7:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:fred_180_2027-06-03@korea-econ-cal-data
+DTSTAMP:20270603T123000Z
+DTSTART;TZID=Asia/Seoul:20270603T213000
+DTEND;TZID=Asia/Seoul:20270603T223000
+SUMMARY:미국 주간실업수당청구
+DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT

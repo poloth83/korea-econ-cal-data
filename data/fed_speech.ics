@@ -15,24 +15,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fed_speech_2025-11-07_7_SpeechViceChairPhilipNJe@korea-econ-cal-data
-DTSTAMP:20251107T120000Z
-DTSTART;TZID=Asia/Seoul:20251107T210000
-DTEND;TZID=Asia/Seoul:20251107T220000
-SUMMARY:Jefferson 연설
-DESCRIPTION:At Euro20+\, Frankfurt am Main\, Germany · 7:00 a.m. ET · Speech - Vice Chair Philip N. Jefferson
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-07_7_SpeechGovernorStephenIMi@korea-econ-cal-data
-DTSTAMP:20251107T200000Z
-DTSTART;TZID=Asia/Seoul:20251108T050000
-DTEND;TZID=Asia/Seoul:20251108T060000
-SUMMARY:Miran 연설
-DESCRIPTION:At the BCVC Summit 2025\, New York\, N.Y. · 3:00 p.m. ET · Speech - Governor Stephen I. Miran
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:fed_speech_2025-11-11_11_DiscussionGovernorMichae@korea-econ-cal-data
 DTSTAMP:20251112T032500Z
 DTSTART;TZID=Asia/Seoul:20251112T122500
