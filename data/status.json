@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T05:34:52.425Z",
-  "manifestUpdatedAt": "2026-12-08T07:08:49.490Z",
+  "generatedAt": "2026-12-09T05:55:17.954Z",
+  "manifestUpdatedAt": "2026-12-09T05:55:09.971Z",
   "agencies": {
     "bok": {
       "filename": "bok.ics",
@@ -25,7 +25,7 @@
     },
     "fed": {
       "filename": "fed.ics",
-      "uploadedAt": "2026-12-08T07:08:49.490Z",
+      "uploadedAt": "2026-12-09T05:55:09.971Z",
       "available": true
     },
     "kostat": {
@@ -35,29 +35,29 @@
     }
   },
   "sync": {
-    "generatedAt": "2026-12-08T07:08:49.490Z",
+    "generatedAt": "2026-12-09T05:55:09.971Z",
     "window": {
-      "start": "2025-11-08",
-      "end": "2027-06-06"
+      "start": "2025-11-09",
+      "end": "2027-06-07"
     },
     "fred": {
       "success": true,
       "skipped": false,
       "partial": false,
-      "count": 302,
-      "sourceRecords": 302,
+      "count": 280,
+      "sourceRecords": 280,
       "failures": [],
       "error": null
     },
     "fed": {
-      "count": 517,
+      "count": 495,
       "changed": true,
       "skippedWrite": false,
       "filename": "fed.ics"
     },
     "fedSpeech": {
       "count": 138,
-      "changed": true,
+      "changed": false,
       "error": null,
       "filename": "fed_speech.ics"
     },
@@ -114,15 +114,15 @@
   },
   "verification": {
     "forexFactory": {
-      "generatedAt": "2026-12-08T07:08:55.042Z",
+      "generatedAt": "2026-12-09T05:55:17.697Z",
       "status": "ok",
       "verificationSkippedReason": null,
       "counts": {
-        "forexFactoryHighUsd": 9,
-        "appFedEvents": 517,
+        "forexFactoryHighUsd": 10,
+        "appFedEvents": 495,
         "checked": 8,
         "mismatches": 0,
-        "ignored": 1
+        "ignored": 2
       },
       "feedErrors": []
     }
