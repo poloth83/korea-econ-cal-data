@@ -8595,12 +8595,30 @@ DESCRIPTION:11월 통화정책방향 결정회의(2026-11-26) 의사록 · 통�
 LOCATION:Bank of Korea
 END:VEVENT
 BEGIN:VEVENT
+UID:fed_speech_2026-12-15_15_SpeechViceChairforSuperv@korea-econ-cal-data
+DTSTAMP:20261215T120000Z
+DTSTART;TZID=Asia/Seoul:20261215T210000
+DTEND;TZID=Asia/Seoul:20261215T220000
+SUMMARY:Bowman 연설
+DESCRIPTION:At the Financial Stability Board Modernisation Virtual Outreach (Virtual) · 7:00 a.m. ET · Speech - Vice Chair for Supervision Michelle W. Bowman
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:fred_46_2026-12-15@korea-econ-cal-data
 DTSTAMP:20261215T133000Z
 DTSTART;TZID=Asia/Seoul:20261215T223000
 DTEND;TZID=Asia/Seoul:20261215T233000
 SUMMARY:미국 PPI
 DESCRIPTION:Producer Price Index · 08:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:fed_speech_2026-12-15_15_TestimonyViceChairforSup@korea-econ-cal-data
+DTSTAMP:20261215T150000Z
+DTSTART;TZID=Asia/Seoul:20261216T000000
+DTEND;TZID=Asia/Seoul:20261216T010000
+SUMMARY:Bowman 증언
+DESCRIPTION:Before the U.S. Senate Committee on Banking\, Housing\, and Urban Affairs · 10:00 a.m. ET · Testimony - Vice Chair for Supervision Michelle W. Bowman
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
@@ -8638,6 +8656,15 @@ DTSTART;TZID=Asia/Seoul:20261216T223000
 DTEND;TZID=Asia/Seoul:20261216T233000
 SUMMARY:미국 소매판매
 DESCRIPTION:Advance Monthly Sales for Retail and Food Services · 08:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:fed_speech_2026-12-16_16_SpeechViceChairforSuperv@korea-econ-cal-data
+DTSTAMP:20261216T140000Z
+DTSTART;TZID=Asia/Seoul:20261216T230000
+DTEND;TZID=Asia/Seoul:20261217T000000
+SUMMARY:Bowman 연설
+DESCRIPTION:At the Yale CEO Summit\, New York\, N.Y.  · 9:00 a.m. ET · Speech - Vice Chair for Supervision Michelle W. Bowman
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT

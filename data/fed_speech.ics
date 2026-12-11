@@ -1256,4 +1256,31 @@ SUMMARY:Cook 연설
 DESCRIPTION:At A Conversation with Governor Lisa D. Cook hosted by the New York Association for Business Economics (NYABE)\, New York\, N.Y. · 2:15 p.m. ET · Speech - Governor Lisa D. Cook
 LOCATION:United States
 END:VEVENT
+BEGIN:VEVENT
+UID:fed_speech_2026-12-15_15_SpeechViceChairforSuperv@korea-econ-cal-data
+DTSTAMP:20261215T120000Z
+DTSTART;TZID=Asia/Seoul:20261215T210000
+DTEND;TZID=Asia/Seoul:20261215T220000
+SUMMARY:Bowman 연설
+DESCRIPTION:At the Financial Stability Board Modernisation Virtual Outreach (Virtual) · 7:00 a.m. ET · Speech - Vice Chair for Supervision Michelle W. Bowman
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:fed_speech_2026-12-15_15_TestimonyViceChairforSup@korea-econ-cal-data
+DTSTAMP:20261215T150000Z
+DTSTART;TZID=Asia/Seoul:20261216T000000
+DTEND;TZID=Asia/Seoul:20261216T010000
+SUMMARY:Bowman 증언
+DESCRIPTION:Before the U.S. Senate Committee on Banking\, Housing\, and Urban Affairs · 10:00 a.m. ET · Testimony - Vice Chair for Supervision Michelle W. Bowman
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:fed_speech_2026-12-16_16_SpeechViceChairforSuperv@korea-econ-cal-data
+DTSTAMP:20261216T140000Z
+DTSTART;TZID=Asia/Seoul:20261216T230000
+DTEND;TZID=Asia/Seoul:20261217T000000
+SUMMARY:Bowman 연설
+DESCRIPTION:At the Yale CEO Summit\, New York\, N.Y.  · 9:00 a.m. ET · Speech - Vice Chair for Supervision Michelle W. Bowman
+LOCATION:United States
+END:VEVENT
 END:VCALENDAR
