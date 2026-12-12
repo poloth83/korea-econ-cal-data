@@ -15,15 +15,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fed_speech_2025-11-11_11_DiscussionGovernorMichae@korea-econ-cal-data
-DTSTAMP:20251112T032500Z
-DTSTART;TZID=Asia/Seoul:20251112T122500
-DTEND;TZID=Asia/Seoul:20251112T132500
-SUMMARY:Barr 토론
-DESCRIPTION:At the Singapore FinTech Festival\, Singapore · 10:25 p.m. ET · Discussion - Governor Michael S. Barr
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:fed_speech_2025-11-12_12_DiscussionGovernorChrist@korea-econ-cal-data
 DTSTAMP:20251112T152000Z
 DTSTART;TZID=Asia/Seoul:20251113T002000
