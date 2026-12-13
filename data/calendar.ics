@@ -18,24 +18,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fed_speech_2025-11-12_12_DiscussionGovernorChrist@korea-econ-cal-data
-DTSTAMP:20251112T152000Z
-DTSTART;TZID=Asia/Seoul:20251113T002000
-DTEND;TZID=Asia/Seoul:20251113T012000
-SUMMARY:Waller 토론
-DESCRIPTION:At the Ninth Annual Fintech Conference hosted by the Federal Reserve Bank of Philadelphia\, Philadelphia\, Pa. · 10:20 a.m. ET · Discussion - Governor Christopher J. Waller
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-12_12_DiscussionGovernorStephe@korea-econ-cal-data
-DTSTAMP:20251112T173000Z
-DTSTART;TZID=Asia/Seoul:20251113T023000
-DTEND;TZID=Asia/Seoul:20251113T033000
-SUMMARY:Miran 토론
-DESCRIPTION:At the Fireside Chat at University of Cambridge Judge Business School\, Cambridge\, United Kingdom · 12:30 p.m. ET · Discussion - Governor Stephen I. Miran
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:bok-2025-11-14-gluonw@korea-econ-cal-data
 DTSTAMP:20251113T210000Z
 DTSTART;TZID=Asia/Seoul:20251114T060000
@@ -11217,6 +11199,15 @@ DTSTART;TZID=Asia/Seoul:20270610T030000
 DTEND;TZID=Asia/Seoul:20270610T040000
 SUMMARY:FOMC 6월 금리결정 + 의장 회견
 DESCRIPTION:Fed 공식 일정 · 14:00 ET (KST 기준 다음날 03:00)
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:umich_prelim_2027-06-11@korea-econ-cal-data
+DTSTAMP:20270611T140000Z
+DTSTART;TZID=Asia/Seoul:20270611T230000
+DTEND;TZID=Asia/Seoul:20270612T000000
+SUMMARY:미시간대 소비자심리 (예비)
+DESCRIPTION:University of Michigan Surveys of Consumers (Preliminary) · 10:00 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
