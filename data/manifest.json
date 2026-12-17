@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T15:28:21.281Z",
+  "updatedAt": "2026-12-17T01:45:14.529Z",
   "agencies": {
     "bok": {
       "filename": "bok.ics",
@@ -8,7 +8,7 @@
     },
     "moef": {
       "filename": "moef.ics",
-      "uploadedAt": "2026-12-14T09:27:49.978Z"
+      "uploadedAt": "2026-12-17T01:45:14.529Z"
     },
     "ust": {
       "filename": "ust.ics",
