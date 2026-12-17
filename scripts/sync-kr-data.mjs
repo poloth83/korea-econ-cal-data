@@ -19,7 +19,8 @@ const FETCH_TIMEOUT_MS = 15_000;
 
 const BOK_URL = 'https://www.bok.or.kr/portal/stats/statsPublictSchdul/listKnd.do';
 const MOEF_MONTH_URL = 'https://ktb.moef.go.kr/mnbyIsuCldr.do';
-const KOSTAT_URL = 'https://kostat.go.kr/newsPln.es';
+// 국가데이터처 개편으로 kostat.go.kr → mods.go.kr 이전 (2026-12-17). 쿼리·페이지 구조는 동일.
+const KOSTAT_URL = 'https://mods.go.kr/newsPln.es';
 
 // 금통위(금융통화위원회) 일정 — BOK 통계공표일정 페이지(BOK_URL)에는 없고, 매년 10월 말
 // "익년 금융통화위원회 정기회의 개최 및 의사록 공개 예정일정" 보도자료의 첨부 PDF에만 실려
@@ -143,6 +144,38 @@ function escIcs(s) {
     .replace(/;/g, '\\;')
     .replace(/,/g, '\\,')
     .replace(/\n/g, '\\n');
+}
+
+function unescIcs(s) {
+  return String(s || '')
+    .replace(/\\n/g, '\n')
+    .replace(/\\,/g, ',')
+    .replace(/\\;/g, ';')
+    .replace(/\\\\/g, '\\');
+}
+
+// 이 스크립트가 직접 쓴 data/*.ics를 이벤트 객체로 되읽는다 (연도 전환 시 과거 이벤트 보존용).
+// 우리 출력 포맷은 결정적이므로 전용 파서로 충분하다. 파일이 없거나 형식이 다르면 빈 배열.
+function readExistingIcsEvents(filename) {
+  const filePath = path.join(DATA_DIR, filename);
+  if (!fs.existsSync(filePath)) return [];
+  const text = fs.readFileSync(filePath, 'utf8').replace(/\r\n/g, '\n');
+  const events = [];
+  for (const m of text.matchAll(/BEGIN:VEVENT\n([\s\S]*?)\nEND:VEVENT/g)) {
+    const block = m[1];
+    const uid = block.match(/^UID:(.*)$/m)?.[1] || '';
+    const dtstart = block.match(/^DTSTART;TZID=Asia\/Seoul:(\d{8})T(\d{4})/m);
+    if (!uid || !dtstart) continue;
+    events.push({
+      id: unescIcs(uid.replace(/@korea-econ-cal-data$/, '')),
+      date: `${dtstart[1].slice(0, 4)}-${dtstart[1].slice(4, 6)}-${dtstart[1].slice(6, 8)}`,
+      time: `${dtstart[2].slice(0, 2)}:${dtstart[2].slice(2, 4)}`,
+      title: unescIcs(block.match(/^SUMMARY:(.*)$/m)?.[1] || ''),
+      note: unescIcs(block.match(/^DESCRIPTION:(.*)$/m)?.[1] || ''),
+      location: unescIcs(block.match(/^LOCATION:(.*)$/m)?.[1] || ''),
+    });
+  }
+  return events;
 }
 
 function eventsToIcs(events, calendarName, prodId) {
@@ -434,7 +467,17 @@ async function fetchKostatEvents() {
     });
   }
 
-  return { events: dedupeSort(events), meta: { year: headingYear } };
+  // 연도 전환 보존 — 페이지는 headingYear 한 해만 보여주므로 파일을 그대로 다시 쓰면
+  // 연초에 전년도 말 일정이 사라진다. 기존 kostat.ics에서 headingYear 이전 연도의
+  // 이벤트를 아카이브 윈도우 내에서 유지한다. headingYear 당해 연도는 페이지가 정본이라
+  // 기존 것을 섞지 않는다 (일정 변경·취소 반영 유지).
+  const preserved = readExistingIcsEvents('kostat.ics')
+    .filter(ev => Number(ev.date.slice(0, 4)) < headingYear && inWindow(ev.date));
+
+  return {
+    events: dedupeSort([...preserved, ...events]),
+    meta: { year: headingYear, preservedPastYears: preserved.length },
+  };
 }
 
 function writeIfChanged(filename, content) {
