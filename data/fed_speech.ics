@@ -1256,4 +1256,13 @@ SUMMARY:Bowman 연설
 DESCRIPTION:At the Yale CEO Summit\, New York\, N.Y.  · 9:00 a.m. ET · Speech - Vice Chair for Supervision Michelle W. Bowman
 LOCATION:United States
 END:VEVENT
+BEGIN:VEVENT
+UID:fed_speech_2026-12-18_18_PanelDiscussionViceChair@korea-econ-cal-data
+DTSTAMP:20261218T160000Z
+DTSTART;TZID=Asia/Seoul:20261219T010000
+DTEND;TZID=Asia/Seoul:20261219T020000
+SUMMARY:Bowman 패널토론
+DESCRIPTION:At the Policy Roundtable: A discussion with federal and state financial regulators and industry leaders\, Little Rock\, Ark. · 11:00 a.m. ET · Panel Discussion - Vice Chair for Supervision Michelle W. Bowman
+LOCATION:United States
+END:VEVENT
 END:VCALENDAR
