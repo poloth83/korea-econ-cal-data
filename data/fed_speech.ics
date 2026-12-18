@@ -15,24 +15,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fed_speech_2025-11-17_17_SpeechViceChairPhilipNJe@korea-econ-cal-data
-DTSTAMP:20251117T143000Z
-DTSTART;TZID=Asia/Seoul:20251117T233000
-DTEND;TZID=Asia/Seoul:20251118T003000
-SUMMARY:Jefferson 연설
-DESCRIPTION:At the Federal Reserve Bank of Kansas City\, Kansas City\, Mo. · 9:30 a.m. ET · Speech - Vice Chair Philip N. Jefferson
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-17_17_SpeechGovernorChristophe@korea-econ-cal-data
-DTSTAMP:20251117T203500Z
-DTSTART;TZID=Asia/Seoul:20251118T053500
-DTEND;TZID=Asia/Seoul:20251118T063500
-SUMMARY:Waller 연설
-DESCRIPTION:At the Society of Professional Economists (SPE) Annual Dinner 2025\, London\, United Kingdom · 3:35 p.m. ET · Speech - Governor Christopher J. Waller
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:fed_speech_2025-11-18_18_SpeechGovernorMichaelSBa@korea-econ-cal-data
 DTSTAMP:20251118T153000Z
 DTSTART;TZID=Asia/Seoul:20251119T003000
