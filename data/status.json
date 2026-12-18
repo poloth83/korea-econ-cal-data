@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T21:12:04.242Z",
-  "manifestUpdatedAt": "2026-12-17T21:11:58.670Z",
+  "generatedAt": "2026-12-18T00:25:23.861Z",
+  "manifestUpdatedAt": "2026-12-18T00:25:06.257Z",
   "agencies": {
     "bok": {
       "filename": "bok.ics",
-      "uploadedAt": "2026-12-14T09:27:49.978Z",
+      "uploadedAt": "2026-12-18T00:25:06.257Z",
       "available": true
     },
     "moef": {
@@ -64,16 +64,28 @@
     "manifestChanged": true
   },
   "koreaSync": {
-    "generatedAt": "2026-12-17T21:10:51.063Z",
+    "generatedAt": "2026-12-18T00:25:06.257Z",
     "window": {
-      "start": "2025-11-17",
-      "end": "2027-06-15"
+      "start": "2025-11-18",
+      "end": "2027-06-16"
     },
     "sources": {
+      "kostat": {
+        "success": true,
+        "count": 103,
+        "changed": false,
+        "skippedWrite": false,
+        "filename": "kostat.ics",
+        "meta": {
+          "year": 2026,
+          "preservedPastYears": 0
+        },
+        "error": null
+      },
       "bok": {
         "success": true,
-        "count": 190,
-        "changed": false,
+        "count": 189,
+        "changed": true,
         "skippedWrite": false,
         "filename": "bok.ics",
         "meta": {
@@ -88,25 +100,18 @@
         "error": null
       },
       "moef": {
-        "success": false,
-        "count": 0,
+        "success": true,
+        "count": 99,
         "changed": false,
-        "skippedWrite": true,
+        "skippedWrite": false,
         "filename": "moef.ics",
-        "meta": null,
-        "error": "fetch failed"
-      },
-      "kostat": {
-        "success": false,
-        "count": 0,
-        "changed": false,
-        "skippedWrite": true,
-        "filename": "kostat.ics",
-        "meta": null,
-        "error": "fetch failed"
+        "meta": {
+          "months": 20
+        },
+        "error": null
       }
     },
-    "manifestChanged": false
+    "manifestChanged": true
   },
   "verification": {
     "forexFactory": {
