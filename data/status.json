@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T00:40:28.018Z",
+  "generatedAt": "2026-12-19T21:11:46.833Z",
   "manifestUpdatedAt": "2026-12-19T00:40:22.379Z",
   "agencies": {
     "bok": {
@@ -64,7 +64,7 @@
     "manifestChanged": true
   },
   "koreaSync": {
-    "generatedAt": "2026-12-19T00:20:50.867Z",
+    "generatedAt": "2026-12-19T21:11:23.707Z",
     "window": {
       "start": "2025-11-19",
       "end": "2027-06-17"
@@ -85,7 +85,7 @@
       "bok": {
         "success": true,
         "count": 188,
-        "changed": true,
+        "changed": false,
         "skippedWrite": false,
         "filename": "bok.ics",
         "meta": {
@@ -111,7 +111,7 @@
         "error": null
       }
     },
-    "manifestChanged": true
+    "manifestChanged": false
   },
   "verification": {
     "forexFactory": {
