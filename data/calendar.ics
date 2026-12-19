@@ -18,24 +18,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fred_95_2025-11-18@korea-econ-cal-data
-DTSTAMP:20251118T133000Z
-DTSTART;TZID=Asia/Seoul:20251118T223000
-DTEND;TZID=Asia/Seoul:20251118T233000
-SUMMARY:미국 제조업수주 / 내구재
-DESCRIPTION:Manufacturer's Shipments\, Inventories\, and Orders (M3) Survey · 08:30 ET
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-18_18_SpeechGovernorMichaelSBa@korea-econ-cal-data
-DTSTAMP:20251118T153000Z
-DTSTART;TZID=Asia/Seoul:20251119T003000
-DTEND;TZID=Asia/Seoul:20251119T013000
-SUMMARY:Barr 연설
-DESCRIPTION:At the Kogod School of Business Alan Meltzer Speaker Series\, Washington\, D.C. · 10:30 a.m. ET · Speech - Governor Michael S. Barr
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:fred_51_2025-11-19@korea-econ-cal-data
 DTSTAMP:20251119T133000Z
 DTSTART;TZID=Asia/Seoul:20251119T223000

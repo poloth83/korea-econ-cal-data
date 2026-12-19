@@ -15,15 +15,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fed_speech_2025-11-18_18_SpeechGovernorMichaelSBa@korea-econ-cal-data
-DTSTAMP:20251118T153000Z
-DTSTART;TZID=Asia/Seoul:20251119T003000
-DTEND;TZID=Asia/Seoul:20251119T013000
-SUMMARY:Barr 연설
-DESCRIPTION:At the Kogod School of Business Alan Meltzer Speaker Series\, Washington\, D.C. · 10:30 a.m. ET · Speech - Governor Michael S. Barr
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:fed_speech_2025-11-19_19_SpeechGovernorStephenIMi@korea-econ-cal-data
 DTSTAMP:20251119T150000Z
 DTSTART;TZID=Asia/Seoul:20251120T000000
