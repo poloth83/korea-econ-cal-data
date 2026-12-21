@@ -72,15 +72,6 @@ DESCRIPTION:At Assessing Resilience and Vulnerabilities in the Financial System:
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
-UID:bok-2025-11-21-85697g@korea-econ-cal-data
-DTSTAMP:20251120T210000Z
-DTSTART;TZID=Asia/Seoul:20251121T060000
-DTEND;TZID=Asia/Seoul:20251121T063000
-SUMMARY:[BOK] 생산자물가지수
-DESCRIPTION:한국은행 통계공표일정 · 대상기간: 2025 10 · 06:00 KST
-LOCATION:Bank of Korea
-END:VEVENT
-BEGIN:VEVENT
 UID:fed_speech_2025-11-20_20_DiscussionGovernorStephe@korea-econ-cal-data
 DTSTAMP:20251120T231500Z
 DTSTART;TZID=Asia/Seoul:20251121T081500
