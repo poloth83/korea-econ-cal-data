@@ -4,6 +4,7 @@
 
 - **규칙 수정** — 해당 `sync-*-data.mjs` 편집 → `node scripts/sync-kr-data.mjs --dry-run` 검증 → commit/push → 필요시 `gh workflow run sync-kr-data.yml`.
 - **알려진 정상 케이스** — fed.ics는 KST 저장(10:00 ET 겨울 이벤트가 날짜 +1로 보이며 UID의 날짜가 실제 ET 발표일), BOK 차년도 미발표 시 `skippedYears`로 스킵. kostat 소스는 mods.go.kr(국가데이터처 개편, 2026-12-17 이전)이며 연도 전환 시 전년도 이벤트를 기존 파일에서 보존(`preservedPastYears` 메타). 연말에 차년도 보도계획 미게시로 차년도 0건인 것도 정상.
+- **CB 소비자신뢰지수 발표일** — 기본은 매월 마지막 화요일 규칙이되, 공휴일 주간 등 공식 예외는 `sync-us-data.mjs`의 `CB_CONF_RELEASE_DATES`에 월 단위로 등록(2026-12 → 12/22, 2026-12-22 신설). 규칙과 어긋나는 달은 FF 교차검증 mismatch로 발행이 막혀 드러나므로, 그때 conference-board.org 공식 안내를 확인해 표에 한 줄 추가하면 됨.
 - **금통위 일정은 하드코딩** — BOK 통계공표일정 페이지에 금통위는 없음(매년 10월 말 보도자료 첨부 PDF에만 게시). `sync-kr-data.mjs`의 `BOK_MPC_MEETINGS` 배열이 소스이고, 예약 루틴 `korea-econ-cal-bok-mpc-annual`(11/5·12/5)이 연 1회 갱신해 bok.ics로 방출.
 - **생성 윈도우(-13개월~+180일)와 면제 대상** — 크롤링 소스(통계공표·moef·kostat·FRED)는 +180일 상한이 정상(먼 미래 부재는 버그 아님). 확정 연간 일정인 **금통위(`afterArchiveCutoff`, commit f92f54f)와 FOMC(필터 미적용)는 상한 면제**라 익년 연말까지 전부 방출됨 — 감사 루틴이 이를 이상으로 보고하지 말 것.
 - **ForexFactory 검증 status 어휘** — 'ok'/'no-comparable-events'(조용한 주, 정상)/'mismatch'(커밋 게이트 차단 → 2026-10-04부터 워크플로를 실패로 종료해 알림)/'blocked'(피드 장애·fed.ics 누락). FF는 미 지표 임팩트를 주별 재평가하므로(2026-09-21주 High USD 0건) `verify-forexfactory.mjs`는 USD High+Medium을 검증 대상으로 삼음.
