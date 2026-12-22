@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T02:38:16.460Z",
-  "manifestUpdatedAt": "2026-12-21T00:20:48.568Z",
+  "generatedAt": "2026-12-22T03:17:29.662Z",
+  "manifestUpdatedAt": "2026-12-22T03:17:25.234Z",
   "agencies": {
     "bok": {
       "filename": "bok.ics",
@@ -20,12 +20,12 @@
     },
     "fed_speech": {
       "filename": "fed_speech.ics",
-      "uploadedAt": "2026-12-19T00:40:22.379Z",
+      "uploadedAt": "2026-12-22T03:17:25.234Z",
       "available": true
     },
     "fed": {
       "filename": "fed.ics",
-      "uploadedAt": "2026-12-19T00:40:22.379Z",
+      "uploadedAt": "2026-12-22T03:17:25.234Z",
       "available": true
     },
     "kostat": {
@@ -35,33 +35,33 @@
     }
   },
   "sync": {
-    "generatedAt": "2026-12-19T23:55:12.184Z",
+    "generatedAt": "2026-12-22T03:17:25.234Z",
     "window": {
-      "start": "2025-11-19",
-      "end": "2027-06-17"
+      "start": "2025-11-22",
+      "end": "2027-06-20"
     },
     "fred": {
       "success": true,
       "skipped": false,
       "partial": false,
-      "count": 278,
-      "sourceRecords": 278,
+      "count": 275,
+      "sourceRecords": 275,
       "failures": [],
       "error": null
     },
     "fed": {
-      "count": 493,
-      "changed": false,
+      "count": 490,
+      "changed": true,
       "skippedWrite": false,
       "filename": "fed.ics"
     },
     "fedSpeech": {
-      "count": 136,
-      "changed": false,
+      "count": 130,
+      "changed": true,
       "error": null,
       "filename": "fed_speech.ics"
     },
-    "manifestChanged": false
+    "manifestChanged": true
   },
   "koreaSync": {
     "generatedAt": "2026-12-22T02:37:54.527Z",
@@ -115,15 +115,15 @@
   },
   "verification": {
     "forexFactory": {
-      "generatedAt": "2026-12-19T23:55:16.367Z",
+      "generatedAt": "2026-12-22T03:17:29.498Z",
       "status": "ok",
       "verificationSkippedReason": null,
       "counts": {
-        "forexFactoryHighUsd": 7,
-        "appFedEvents": 493,
-        "checked": 6,
+        "forexFactoryHighUsd": 4,
+        "appFedEvents": 490,
+        "checked": 4,
         "mismatches": 0,
-        "ignored": 1
+        "ignored": 0
       },
       "feedErrors": []
     }

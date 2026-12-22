@@ -18,87 +18,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fred_51_2025-11-19@korea-econ-cal-data
-DTSTAMP:20251119T133000Z
-DTSTART;TZID=Asia/Seoul:20251119T223000
-DTEND;TZID=Asia/Seoul:20251119T233000
-SUMMARY:미국 무역수지
-DESCRIPTION:U.S. International Trade in Goods and Services · 08:30 ET
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-19_19_SpeechGovernorStephenIMi@korea-econ-cal-data
-DTSTAMP:20251119T150000Z
-DTSTART;TZID=Asia/Seoul:20251120T000000
-DTEND;TZID=Asia/Seoul:20251120T010000
-SUMMARY:Miran 연설
-DESCRIPTION:At the Bank Policy Institute and Small Business &amp\; Entrepreneurship Council: Conversation with Governor Stephen I. Miran\, Washington\, D.C. · 10:00 a.m. ET · Speech - Governor Stephen I. Miran
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fred_180_2025-11-20@korea-econ-cal-data
-DTSTAMP:20251120T133000Z
-DTSTART;TZID=Asia/Seoul:20251120T223000
-DTEND;TZID=Asia/Seoul:20251120T233000
-SUMMARY:미국 주간실업수당청구
-DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fred_50_2025-11-20@korea-econ-cal-data
-DTSTAMP:20251120T133000Z
-DTSTART;TZID=Asia/Seoul:20251120T223000
-DTEND;TZID=Asia/Seoul:20251120T233000
-SUMMARY:미국 고용지표 (NFP)
-DESCRIPTION:Employment Situation · 08:30 ET
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-20_20_DiscussionGovernorMichae@korea-econ-cal-data
-DTSTAMP:20251120T143000Z
-DTSTART;TZID=Asia/Seoul:20251120T233000
-DTEND;TZID=Asia/Seoul:20251121T003000
-SUMMARY:Barr 토론
-DESCRIPTION:At the FinRegLab AI Symposium 2025\, Washington\, D.C. · 9:30 a.m. ET · Discussion - Governor Michael S. Barr
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-20_20_SpeechGovernorLisaDCook@korea-econ-cal-data
-DTSTAMP:20251120T160000Z
-DTSTART;TZID=Asia/Seoul:20251121T010000
-DTEND;TZID=Asia/Seoul:20251121T020000
-SUMMARY:Cook 연설
-DESCRIPTION:At Assessing Resilience and Vulnerabilities in the Financial System: A Conversation with Fed Governor Lisa D. Cook\, Washington\, D.C. · 11:00 a.m. ET · Speech - Governor Lisa D. Cook
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-20_20_DiscussionGovernorStephe@korea-econ-cal-data
-DTSTAMP:20251120T231500Z
-DTSTART;TZID=Asia/Seoul:20251121T081500
-DTEND;TZID=Asia/Seoul:20251121T091500
-SUMMARY:Miran 토론
-DESCRIPTION:At American Investment Council General Counsel Day\, New York\, N.Y. · 6:15 p.m. ET · Discussion - Governor Stephen I. Miran
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-21_21_SpeechGovernorMichaelSBa@korea-econ-cal-data
-DTSTAMP:20251121T133000Z
-DTSTART;TZID=Asia/Seoul:20251121T223000
-DTEND;TZID=Asia/Seoul:20251121T233000
-SUMMARY:Barr 연설
-DESCRIPTION:At the College Fed Challenge Finals\, Washington\, D.C. · 8:30 a.m. ET · Speech - Governor Michael S. Barr
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-21_21_SpeechViceChairPhilipNJe@korea-econ-cal-data
-DTSTAMP:20251121T134500Z
-DTSTART;TZID=Asia/Seoul:20251121T224500
-DTEND;TZID=Asia/Seoul:20251121T234500
-SUMMARY:Jefferson 연설
-DESCRIPTION:At the 2025 Federal Reserve Bank of Cleveland Financial Stability Conference\, Cleveland\, Ohio · 8:45 a.m. ET · Speech - Vice Chair Philip N. Jefferson
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:moef-2025-11-24-n6cg1s@korea-econ-cal-data
 DTSTAMP:20251124T020000Z
 DTSTART;TZID=Asia/Seoul:20251124T110000
@@ -8673,6 +8592,15 @@ DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결
 LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
+UID:cb_conf_2026-12-22@korea-econ-cal-data
+DTSTAMP:20261222T150000Z
+DTSTART;TZID=Asia/Seoul:20261223T000000
+DTEND;TZID=Asia/Seoul:20261223T010000
+SUMMARY:CB 소비자신뢰지수
+DESCRIPTION:Conference Board Consumer Confidence Index · 10:00 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-52-week-bill-2026-12-22@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20261222T163000Z
@@ -8899,15 +8827,6 @@ DTEND;TZID=Asia/Seoul:20261229T123000
 SUMMARY:[BOK] 금융기관 가중평균금리
 DESCRIPTION:한국은행 통계공표일정 · 대상기간: 2026 11 · 12:00 KST
 LOCATION:Bank of Korea
-END:VEVENT
-BEGIN:VEVENT
-UID:cb_conf_2026-12-29@korea-econ-cal-data
-DTSTAMP:20261229T150000Z
-DTSTART;TZID=Asia/Seoul:20261230T000000
-DTEND;TZID=Asia/Seoul:20261230T010000
-SUMMARY:CB 소비자신뢰지수
-DESCRIPTION:Conference Board Consumer Confidence Index · 10:00 ET
-LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-6-week-bill-2026-12-29@korea-econ-cal-data

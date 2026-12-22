@@ -15,60 +15,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fed_speech_2025-11-19_19_SpeechGovernorStephenIMi@korea-econ-cal-data
-DTSTAMP:20251119T150000Z
-DTSTART;TZID=Asia/Seoul:20251120T000000
-DTEND;TZID=Asia/Seoul:20251120T010000
-SUMMARY:Miran 연설
-DESCRIPTION:At the Bank Policy Institute and Small Business &amp\; Entrepreneurship Council: Conversation with Governor Stephen I. Miran\, Washington\, D.C. · 10:00 a.m. ET · Speech - Governor Stephen I. Miran
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-20_20_DiscussionGovernorMichae@korea-econ-cal-data
-DTSTAMP:20251120T143000Z
-DTSTART;TZID=Asia/Seoul:20251120T233000
-DTEND;TZID=Asia/Seoul:20251121T003000
-SUMMARY:Barr 토론
-DESCRIPTION:At the FinRegLab AI Symposium 2025\, Washington\, D.C. · 9:30 a.m. ET · Discussion - Governor Michael S. Barr
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-20_20_SpeechGovernorLisaDCook@korea-econ-cal-data
-DTSTAMP:20251120T160000Z
-DTSTART;TZID=Asia/Seoul:20251121T010000
-DTEND;TZID=Asia/Seoul:20251121T020000
-SUMMARY:Cook 연설
-DESCRIPTION:At Assessing Resilience and Vulnerabilities in the Financial System: A Conversation with Fed Governor Lisa D. Cook\, Washington\, D.C. · 11:00 a.m. ET · Speech - Governor Lisa D. Cook
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-20_20_DiscussionGovernorStephe@korea-econ-cal-data
-DTSTAMP:20251120T231500Z
-DTSTART;TZID=Asia/Seoul:20251121T081500
-DTEND;TZID=Asia/Seoul:20251121T091500
-SUMMARY:Miran 토론
-DESCRIPTION:At American Investment Council General Counsel Day\, New York\, N.Y. · 6:15 p.m. ET · Discussion - Governor Stephen I. Miran
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-21_21_SpeechGovernorMichaelSBa@korea-econ-cal-data
-DTSTAMP:20251121T133000Z
-DTSTART;TZID=Asia/Seoul:20251121T223000
-DTEND;TZID=Asia/Seoul:20251121T233000
-SUMMARY:Barr 연설
-DESCRIPTION:At the College Fed Challenge Finals\, Washington\, D.C. · 8:30 a.m. ET · Speech - Governor Michael S. Barr
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
-UID:fed_speech_2025-11-21_21_SpeechViceChairPhilipNJe@korea-econ-cal-data
-DTSTAMP:20251121T134500Z
-DTSTART;TZID=Asia/Seoul:20251121T224500
-DTEND;TZID=Asia/Seoul:20251121T234500
-SUMMARY:Jefferson 연설
-DESCRIPTION:At the 2025 Federal Reserve Bank of Cleveland Financial Stability Conference\, Cleveland\, Ohio · 8:45 a.m. ET · Speech - Vice Chair Philip N. Jefferson
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:fed_speech_2025-12-01_1_SpeechChairJeromeHPowell@korea-econ-cal-data
 DTSTAMP:20251202T010000Z
 DTSTART;TZID=Asia/Seoul:20251202T100000
