@@ -71,6 +71,14 @@ const UMICH_RELEASE_DATES = {
   '2027-11': ['2027-11-05', '2027-11-19'], '2027-12': ['2027-12-03', '2027-12-17'],
 };
 
+// CB 소비자신뢰지수 공식 발표일 예외 (YYYY-MM → 날짜). 기본 규칙은 매월 마지막 화요일이지만
+// 연말 등 공휴일 주간에는 CB가 앞당겨 발표함. 출처: conference-board.org/topics/consumer-confidence
+// 의 "next release" 안내 (2026-12-22 확인, FF 피드와 교차 일치 — 12-29 생성이 FF mismatch로
+// 발행을 막았던 원인). 여기 없는 달은 마지막 화요일 규칙으로 계산.
+const CB_CONF_RELEASE_DATES = {
+  '2026-12': '2026-12-22',
+};
+
 const FRED_RELEASES = [
   { id: 9, name: 'Advance Monthly Sales for Retail and Food Services', title: '미국 소매판매', timeEt: '08:30' },
   { id: 10, name: 'Consumer Price Index', title: '미국 CPI', timeEt: '08:30' },
@@ -497,7 +505,8 @@ function generateUsScheduledIndicators(rangeStart, rangeEnd, nfpByMonth = new Ma
     const parseKey = (k) => { const [y, m, d] = k.split('-').map(Number); return new Date(y, m - 1, d); };
     const umFinal = umOfficial ? parseKey(umOfficial[1]) : lastFridayOfMonth(yy, mm);
     const umPrelim = umOfficial ? parseKey(umOfficial[0]) : new Date(umFinal.getFullYear(), umFinal.getMonth(), umFinal.getDate() - 14);
-    const cbConf = lastTuesdayOfMonth(yy, mm);
+    const cbOfficial = CB_CONF_RELEASE_DATES[`${yy}-${String(mm + 1).padStart(2, '0')}`];
+    const cbConf = cbOfficial ? parseKey(cbOfficial) : lastTuesdayOfMonth(yy, mm);
 
     addEvent(ismMfg, '10:00', '미국 ISM 제조업 PMI', 'ism_mfg', 'ISM Manufacturing PMI · 10:00 ET · 매월 1번째 영업일');
     addEvent(ismMfg, '09:45', 'S&P 글로벌 제조업 PMI (확정)', 'spg_mfg_final', 'S&P Global US Manufacturing PMI Final · 9:45 ET');
