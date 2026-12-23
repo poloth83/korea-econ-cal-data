@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T21:11:38.352Z",
+  "generatedAt": "2026-12-23T21:12:14.654Z",
   "manifestUpdatedAt": "2026-12-22T03:17:25.234Z",
   "agencies": {
     "bok": {
@@ -35,7 +35,7 @@
     }
   },
   "sync": {
-    "generatedAt": "2026-12-23T01:28:12.780Z",
+    "generatedAt": "2026-12-23T21:12:09.710Z",
     "window": {
       "start": "2025-11-23",
       "end": "2027-06-21"
@@ -115,7 +115,7 @@
   },
   "verification": {
     "forexFactory": {
-      "generatedAt": "2026-12-23T01:28:17.024Z",
+      "generatedAt": "2026-12-23T21:12:14.481Z",
       "status": "ok",
       "verificationSkippedReason": null,
       "counts": {
