@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T21:12:00.643Z",
+  "generatedAt": "2026-12-23T01:15:03.782Z",
   "manifestUpdatedAt": "2026-12-22T03:17:25.234Z",
   "agencies": {
     "bok": {
@@ -64,10 +64,10 @@
     "manifestChanged": false
   },
   "koreaSync": {
-    "generatedAt": "2026-12-22T21:11:16.008Z",
+    "generatedAt": "2026-12-23T01:14:41.950Z",
     "window": {
-      "start": "2025-11-22",
-      "end": "2027-06-20"
+      "start": "2025-11-23",
+      "end": "2027-06-21"
     },
     "sources": {
       "kostat": {
