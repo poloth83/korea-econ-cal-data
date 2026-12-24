@@ -8906,6 +8906,15 @@ LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-01-04-ly8rfx@korea-econ-cal-data
+DTSTAMP:20270104T020000Z
+DTSTART;TZID=Asia/Seoul:20270104T110000
+DTEND;TZID=Asia/Seoul:20270104T113000
+SUMMARY:[국고채 입찰] 2년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:spg_mfg_final_2027-01-04@korea-econ-cal-data
 DTSTAMP:20270104T144500Z
 DTSTART;TZID=Asia/Seoul:20270104T234500
@@ -8942,6 +8951,15 @@ SUMMARY:미국 26주 T-Bill 입찰
 DESCRIPTION:발표 2026-12-31 · 결제 2027-01-07 · 11:30 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-01-05-12vazb2@korea-econ-cal-data
+DTSTAMP:20270105T020000Z
+DTSTART;TZID=Asia/Seoul:20270105T110000
+DTEND;TZID=Asia/Seoul:20270105T113000
+SUMMARY:[국고채 입찰] 30년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-6-week-bill-2027-01-05@korea-econ-cal-data
@@ -9036,6 +9054,15 @@ DTEND;TZID=Asia/Seoul:20270109T010000
 SUMMARY:미시간대 소비자심리 (예비)
 DESCRIPTION:University of Michigan Surveys of Consumers (Preliminary) · 10:00 ET
 LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-01-11-1rmu37u@korea-econ-cal-data
+DTSTAMP:20270111T020000Z
+DTSTART;TZID=Asia/Seoul:20270111T110000
+DTEND;TZID=Asia/Seoul:20270111T113000
+SUMMARY:[국고채 입찰] 3년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-13-week-bill-2027-01-11@korea-econ-cal-data
@@ -9146,6 +9173,24 @@ LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-01-15-rst9io@korea-econ-cal-data
+DTSTAMP:20270115T020000Z
+DTSTART;TZID=Asia/Seoul:20270115T110000
+DTEND;TZID=Asia/Seoul:20270115T113000
+SUMMARY:[국고채 입찰] 50년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-01-18-cxvxis@korea-econ-cal-data
+DTSTAMP:20270118T020000Z
+DTSTART;TZID=Asia/Seoul:20270118T110000
+DTEND;TZID=Asia/Seoul:20270118T113000
+SUMMARY:[국고채 입찰] 10년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-13-week-bill-2027-01-19@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270119T163000Z
@@ -9245,6 +9290,15 @@ DESCRIPTION:University of Michigan Surveys of Consumers (Final) · 10:00 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-01-25-n6cg1s@korea-econ-cal-data
+DTSTAMP:20270125T020000Z
+DTSTART;TZID=Asia/Seoul:20270125T110000
+DTEND;TZID=Asia/Seoul:20270125T113000
+SUMMARY:[국고채 입찰] 5년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-13-week-bill-2027-01-25@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270125T163000Z
@@ -9273,6 +9327,15 @@ SUMMARY:미국 2년 노트 입찰
 DESCRIPTION:발표 2027-01-21 · 결제 2027-02-01 · 13:00 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-01-26-1cj42jr@korea-econ-cal-data
+DTSTAMP:20270126T020000Z
+DTSTART;TZID=Asia/Seoul:20270126T110000
+DTEND;TZID=Asia/Seoul:20270126T113000
+SUMMARY:[국고채 입찰] 20년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:cb_conf_2027-01-26@korea-econ-cal-data
@@ -9363,6 +9426,15 @@ LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-02-01-ly8rfx@korea-econ-cal-data
+DTSTAMP:20270201T020000Z
+DTSTART;TZID=Asia/Seoul:20270201T110000
+DTEND;TZID=Asia/Seoul:20270201T113000
+SUMMARY:[국고채 입찰] 2년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:spg_mfg_final_2027-02-01@korea-econ-cal-data
 DTSTAMP:20270201T144500Z
 DTSTART;TZID=Asia/Seoul:20270201T234500
@@ -9408,6 +9480,15 @@ DTEND;TZID=Asia/Seoul:20270202T060000
 SUMMARY:QRA — 분기 차입 추정치
 DESCRIPTION:Treasury Quarterly Borrowing Estimate · 15:00 ET
 LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-02-02-12vazb2@korea-econ-cal-data
+DTSTAMP:20270202T020000Z
+DTSTART;TZID=Asia/Seoul:20270202T110000
+DTEND;TZID=Asia/Seoul:20270202T113000
+SUMMARY:[국고채 입찰] 30년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:bok-mpc-minutes-2027-02-02@korea-econ-cal-data
@@ -9504,6 +9585,15 @@ LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-02-05-179ufwf@korea-econ-cal-data
+DTSTAMP:20270205T020000Z
+DTSTART;TZID=Asia/Seoul:20270205T110000
+DTEND;TZID=Asia/Seoul:20270205T113000
+SUMMARY:[국고채 입찰] 물가채
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 물가연동국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-13-week-bill-2027-02-08@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270208T163000Z
@@ -9542,6 +9632,15 @@ SUMMARY:미국 3년 노트 입찰
 DESCRIPTION:발표 2027-02-03 · 결제 2027-02-16 · 13:00 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-02-10-1rmu37u@korea-econ-cal-data
+DTSTAMP:20270210T020000Z
+DTSTART;TZID=Asia/Seoul:20270210T110000
+DTEND;TZID=Asia/Seoul:20270210T113000
+SUMMARY:[국고채 입찰] 3년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-17-week-bill-2027-02-10@korea-econ-cal-data
@@ -9594,6 +9693,15 @@ LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-02-12-rst9io@korea-econ-cal-data
+DTSTAMP:20270212T020000Z
+DTSTART;TZID=Asia/Seoul:20270212T110000
+DTEND;TZID=Asia/Seoul:20270212T113000
+SUMMARY:[국고채 입찰] 50년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:umich_prelim_2027-02-12@korea-econ-cal-data
 DTSTAMP:20270212T150000Z
 DTSTART;TZID=Asia/Seoul:20270213T000000
@@ -9601,6 +9709,15 @@ DTEND;TZID=Asia/Seoul:20270213T010000
 SUMMARY:미시간대 소비자심리 (예비)
 DESCRIPTION:University of Michigan Surveys of Consumers (Preliminary) · 10:00 ET
 LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-02-15-cxvxis@korea-econ-cal-data
+DTSTAMP:20270215T020000Z
+DTSTART;TZID=Asia/Seoul:20270215T110000
+DTEND;TZID=Asia/Seoul:20270215T113000
+SUMMARY:[국고채 입찰] 10년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-13-week-bill-2027-02-16@korea-econ-cal-data
@@ -9693,6 +9810,15 @@ LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-02-22-n6cg1s@korea-econ-cal-data
+DTSTAMP:20270222T020000Z
+DTSTART;TZID=Asia/Seoul:20270222T110000
+DTEND;TZID=Asia/Seoul:20270222T113000
+SUMMARY:[국고채 입찰] 5년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-13-week-bill-2027-02-22@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270222T163000Z
@@ -9711,6 +9837,15 @@ SUMMARY:미국 26주 T-Bill 입찰
 DESCRIPTION:발표 2027-02-18 · 결제 2027-02-25 · 11:30 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-02-23-1cj42jr@korea-econ-cal-data
+DTSTAMP:20270223T020000Z
+DTSTART;TZID=Asia/Seoul:20270223T110000
+DTEND;TZID=Asia/Seoul:20270223T113000
+SUMMARY:[국고채 입찰] 20년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:cb_conf_2027-02-23@korea-econ-cal-data
@@ -9858,6 +9993,15 @@ LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-03-02-ly8rfx@korea-econ-cal-data
+DTSTAMP:20270302T020000Z
+DTSTART;TZID=Asia/Seoul:20270302T110000
+DTEND;TZID=Asia/Seoul:20270302T113000
+SUMMARY:[국고채 입찰] 2년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-6-week-bill-2027-03-02@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270302T163000Z
@@ -9866,6 +10010,15 @@ SUMMARY:미국 6주 T-Bill 입찰
 DESCRIPTION:발표 2027-02-25 · 결제 2027-03-04 · 11:30 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-03-03-12vazb2@korea-econ-cal-data
+DTSTAMP:20270303T020000Z
+DTSTART;TZID=Asia/Seoul:20270303T110000
+DTEND;TZID=Asia/Seoul:20270303T113000
+SUMMARY:[국고채 입찰] 30년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:adp_nfp_2027-03-03@korea-econ-cal-data
@@ -9941,6 +10094,15 @@ SUMMARY:미국 8주 T-Bill 입찰
 DESCRIPTION:발표 2027-03-02 · 결제 2027-03-09 · 11:30 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-03-08-1rmu37u@korea-econ-cal-data
+DTSTAMP:20270308T020000Z
+DTSTART;TZID=Asia/Seoul:20270308T110000
+DTEND;TZID=Asia/Seoul:20270308T113000
+SUMMARY:[국고채 입찰] 3년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-13-week-bill-2027-03-08@korea-econ-cal-data
@@ -10033,6 +10195,15 @@ LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-03-12-rst9io@korea-econ-cal-data
+DTSTAMP:20270312T020000Z
+DTSTART;TZID=Asia/Seoul:20270312T110000
+DTEND;TZID=Asia/Seoul:20270312T113000
+SUMMARY:[국고채 입찰] 50년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:umich_prelim_2027-03-12@korea-econ-cal-data
 DTSTAMP:20270312T150000Z
 DTSTART;TZID=Asia/Seoul:20270313T000000
@@ -10040,6 +10211,15 @@ DTEND;TZID=Asia/Seoul:20270313T010000
 SUMMARY:미시간대 소비자심리 (예비)
 DESCRIPTION:University of Michigan Surveys of Consumers (Preliminary) · 10:00 ET
 LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-03-15-cxvxis@korea-econ-cal-data
+DTSTAMP:20270315T020000Z
+DTSTART;TZID=Asia/Seoul:20270315T110000
+DTEND;TZID=Asia/Seoul:20270315T113000
+SUMMARY:[국고채 입찰] 10년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-13-week-bill-2027-03-15@korea-econ-cal-data
@@ -10150,6 +10330,15 @@ LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-03-22-n6cg1s@korea-econ-cal-data
+DTSTAMP:20270322T020000Z
+DTSTART;TZID=Asia/Seoul:20270322T110000
+DTEND;TZID=Asia/Seoul:20270322T113000
+SUMMARY:[국고채 입찰] 5년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-13-week-bill-2027-03-22@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270322T153000Z
@@ -10168,6 +10357,15 @@ SUMMARY:미국 26주 T-Bill 입찰
 DESCRIPTION:발표 2027-03-18 · 결제 2027-03-25 · 11:30 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-03-23-1cj42jr@korea-econ-cal-data
+DTSTAMP:20270323T020000Z
+DTSTART;TZID=Asia/Seoul:20270323T110000
+DTEND;TZID=Asia/Seoul:20270323T113000
+SUMMARY:[국고채 입찰] 20년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-6-week-bill-2027-03-23@korea-econ-cal-data
@@ -10364,6 +10562,15 @@ LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-04-05-ly8rfx@korea-econ-cal-data
+DTSTAMP:20270405T020000Z
+DTSTART;TZID=Asia/Seoul:20270405T110000
+DTEND;TZID=Asia/Seoul:20270405T113000
+SUMMARY:[국고채 입찰] 2년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:spg_svc_final_2027-04-05@korea-econ-cal-data
 DTSTAMP:20270405T134500Z
 DTSTART;TZID=Asia/Seoul:20270405T224500
@@ -10400,6 +10607,15 @@ SUMMARY:미국 26주 T-Bill 입찰
 DESCRIPTION:발표 2027-04-01 · 결제 2027-04-08 · 11:30 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-04-06-12vazb2@korea-econ-cal-data
+DTSTAMP:20270406T020000Z
+DTSTART;TZID=Asia/Seoul:20270406T110000
+DTEND;TZID=Asia/Seoul:20270406T113000
+SUMMARY:[국고채 입찰] 30년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-6-week-bill-2027-04-06@korea-econ-cal-data
@@ -10460,6 +10676,15 @@ DESCRIPTION:한국은행 금융통화위원회 · 기준금리 결정 발표 통
 LOCATION:Bank of Korea
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-04-09-179ufwf@korea-econ-cal-data
+DTSTAMP:20270409T020000Z
+DTSTART;TZID=Asia/Seoul:20270409T110000
+DTEND;TZID=Asia/Seoul:20270409T113000
+SUMMARY:[국고채 입찰] 물가채
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 물가연동국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:umich_prelim_2027-04-09@korea-econ-cal-data
 DTSTAMP:20270409T140000Z
 DTSTART;TZID=Asia/Seoul:20270409T230000
@@ -10467,6 +10692,15 @@ DTEND;TZID=Asia/Seoul:20270410T000000
 SUMMARY:미시간대 소비자심리 (예비)
 DESCRIPTION:University of Michigan Surveys of Consumers (Preliminary) · 10:00 ET
 LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-04-12-1rmu37u@korea-econ-cal-data
+DTSTAMP:20270412T020000Z
+DTSTART;TZID=Asia/Seoul:20270412T110000
+DTEND;TZID=Asia/Seoul:20270412T113000
+SUMMARY:[국고채 입찰] 3년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-13-week-bill-2027-04-12@korea-econ-cal-data
@@ -10587,6 +10821,24 @@ LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-04-16-rst9io@korea-econ-cal-data
+DTSTAMP:20270416T020000Z
+DTSTART;TZID=Asia/Seoul:20270416T110000
+DTEND;TZID=Asia/Seoul:20270416T113000
+SUMMARY:[국고채 입찰] 50년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-04-19-cxvxis@korea-econ-cal-data
+DTSTAMP:20270419T020000Z
+DTSTART;TZID=Asia/Seoul:20270419T110000
+DTEND;TZID=Asia/Seoul:20270419T113000
+SUMMARY:[국고채 입찰] 10년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-13-week-bill-2027-04-19@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270419T153000Z
@@ -10676,6 +10928,15 @@ DESCRIPTION:University of Michigan Surveys of Consumers (Final) · 10:00 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-04-26-n6cg1s@korea-econ-cal-data
+DTSTAMP:20270426T020000Z
+DTSTART;TZID=Asia/Seoul:20270426T110000
+DTEND;TZID=Asia/Seoul:20270426T113000
+SUMMARY:[국고채 입찰] 5년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-13-week-bill-2027-04-26@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270426T153000Z
@@ -10714,6 +10975,15 @@ SUMMARY:미국 5년 노트 입찰
 DESCRIPTION:발표 2027-04-22 · 결제 2027-04-30 · 13:00 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-04-27-1cj42jr@korea-econ-cal-data
+DTSTAMP:20270427T020000Z
+DTSTART;TZID=Asia/Seoul:20270427T110000
+DTEND;TZID=Asia/Seoul:20270427T113000
+SUMMARY:[국고채 입찰] 20년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:bok-mpc-minutes-2027-04-27@korea-econ-cal-data
@@ -10850,6 +11120,15 @@ DESCRIPTION:Treasury Quarterly Borrowing Estimate · 15:00 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-05-04-ly8rfx@korea-econ-cal-data
+DTSTAMP:20270504T020000Z
+DTSTART;TZID=Asia/Seoul:20270504T110000
+DTEND;TZID=Asia/Seoul:20270504T113000
+SUMMARY:[국고채 입찰] 2년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-6-week-bill-2027-05-04@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270504T153000Z
@@ -10896,6 +11175,15 @@ DESCRIPTION:ISM Services PMI · 10:00 ET · 매월 3번째 영업일
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-05-06-12vazb2@korea-econ-cal-data
+DTSTAMP:20270506T020000Z
+DTSTART;TZID=Asia/Seoul:20270506T110000
+DTEND;TZID=Asia/Seoul:20270506T113000
+SUMMARY:[국고채 입찰] 30년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:challenger_2027-05-06@korea-econ-cal-data
 DTSTAMP:20270506T113000Z
 DTSTART;TZID=Asia/Seoul:20270506T203000
@@ -10914,6 +11202,33 @@ DESCRIPTION:University of Michigan Surveys of Consumers (Preliminary) · 10:00 E
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-05-10-1rmu37u@korea-econ-cal-data
+DTSTAMP:20270510T020000Z
+DTSTART;TZID=Asia/Seoul:20270510T110000
+DTEND;TZID=Asia/Seoul:20270510T113000
+SUMMARY:[국고채 입찰] 3년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-05-14-rst9io@korea-econ-cal-data
+DTSTAMP:20270514T020000Z
+DTSTART;TZID=Asia/Seoul:20270514T110000
+DTEND;TZID=Asia/Seoul:20270514T113000
+SUMMARY:[국고채 입찰] 50년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-05-17-cxvxis@korea-econ-cal-data
+DTSTAMP:20270517T020000Z
+DTSTART;TZID=Asia/Seoul:20270517T110000
+DTEND;TZID=Asia/Seoul:20270517T113000
+SUMMARY:[국고채 입찰] 10년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:umich_final_2027-05-21@korea-econ-cal-data
 DTSTAMP:20270521T140000Z
 DTSTART;TZID=Asia/Seoul:20270521T230000
@@ -10921,6 +11236,24 @@ DTEND;TZID=Asia/Seoul:20270522T000000
 SUMMARY:미시간대 소비자심리 (확정)
 DESCRIPTION:University of Michigan Surveys of Consumers (Final) · 10:00 ET
 LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-05-24-n6cg1s@korea-econ-cal-data
+DTSTAMP:20270524T020000Z
+DTSTART;TZID=Asia/Seoul:20270524T110000
+DTEND;TZID=Asia/Seoul:20270524T113000
+SUMMARY:[국고채 입찰] 5년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-05-25-1cj42jr@korea-econ-cal-data
+DTSTAMP:20270525T020000Z
+DTSTART;TZID=Asia/Seoul:20270525T110000
+DTEND;TZID=Asia/Seoul:20270525T113000
+SUMMARY:[국고채 입찰] 20년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:cb_conf_2027-05-25@korea-econ-cal-data
@@ -10948,6 +11281,24 @@ DTEND;TZID=Asia/Seoul:20270527T102000
 SUMMARY:[BOK] 금통위 통화정책방향 결정회의 (기준금리)
 DESCRIPTION:한국은행 금융통화위원회 · 기준금리 결정 발표 통상 09:45~10:00 · 총재 기자간담회 11:10
 LOCATION:Bank of Korea
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-05-31-ly8rfx@korea-econ-cal-data
+DTSTAMP:20270531T020000Z
+DTSTART;TZID=Asia/Seoul:20270531T110000
+DTEND;TZID=Asia/Seoul:20270531T113000
+SUMMARY:[국고채 입찰] 2년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-06-01-12vazb2@korea-econ-cal-data
+DTSTAMP:20270601T020000Z
+DTSTART;TZID=Asia/Seoul:20270601T110000
+DTEND;TZID=Asia/Seoul:20270601T113000
+SUMMARY:[국고채 입찰] 30년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:spg_mfg_final_2027-06-01@korea-econ-cal-data
@@ -11004,6 +11355,24 @@ DESCRIPTION:ISM Services PMI · 10:00 ET · 매월 3번째 영업일
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-06-04-179ufwf@korea-econ-cal-data
+DTSTAMP:20270604T020000Z
+DTSTART;TZID=Asia/Seoul:20270604T110000
+DTEND;TZID=Asia/Seoul:20270604T113000
+SUMMARY:[국고채 입찰] 물가채
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 물가연동국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-06-07-1rmu37u@korea-econ-cal-data
+DTSTAMP:20270607T020000Z
+DTSTART;TZID=Asia/Seoul:20270607T110000
+DTEND;TZID=Asia/Seoul:20270607T113000
+SUMMARY:[국고채 입찰] 3년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:fomc_2027_6@korea-econ-cal-data
 DTSTAMP:20270609T180000Z
 DTSTART;TZID=Asia/Seoul:20270610T030000
@@ -11011,6 +11380,15 @@ DTEND;TZID=Asia/Seoul:20270610T040000
 SUMMARY:FOMC 6월 금리결정 + 의장 회견
 DESCRIPTION:Fed 공식 일정 · 14:00 ET (KST 기준 다음날 03:00)
 LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-06-11-rst9io@korea-econ-cal-data
+DTSTAMP:20270611T020000Z
+DTSTART;TZID=Asia/Seoul:20270611T110000
+DTEND;TZID=Asia/Seoul:20270611T113000
+SUMMARY:[국고채 입찰] 50년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:umich_prelim_2027-06-11@korea-econ-cal-data
@@ -11022,6 +11400,15 @@ DESCRIPTION:University of Michigan Surveys of Consumers (Preliminary) · 10:00 E
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:moef-2027-06-14-cxvxis@korea-econ-cal-data
+DTSTAMP:20270614T020000Z
+DTSTART;TZID=Asia/Seoul:20270614T110000
+DTEND;TZID=Asia/Seoul:20270614T113000
+SUMMARY:[국고채 입찰] 10년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
 UID:bok-mpc-minutes-2027-06-15@korea-econ-cal-data
 DTSTAMP:20270615T070000Z
 DTSTART;TZID=Asia/Seoul:20270615T160000
@@ -11029,6 +11416,24 @@ DTEND;TZID=Asia/Seoul:20270615T163000
 SUMMARY:[BOK] 금통위 의사록 공개 (5월 통방)
 DESCRIPTION:5월 통화정책방향 결정회의(2027-05-27) 의사록 · 통상 16:00 공개
 LOCATION:Bank of Korea
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-06-21-n6cg1s@korea-econ-cal-data
+DTSTAMP:20270621T020000Z
+DTSTART;TZID=Asia/Seoul:20270621T110000
+DTEND;TZID=Asia/Seoul:20270621T113000
+SUMMARY:[국고채 입찰] 5년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
+UID:moef-2027-06-22-1cj42jr@korea-econ-cal-data
+DTSTAMP:20270622T020000Z
+DTSTART;TZID=Asia/Seoul:20270622T110000
+DTEND;TZID=Asia/Seoul:20270622T113000
+SUMMARY:[국고채 입찰] 20년물
+DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
+LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
 UID:bok-mpc-2027-06-23-fsm@korea-econ-cal-data
