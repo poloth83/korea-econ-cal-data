@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T01:14:16.337Z",
-  "manifestUpdatedAt": "2026-12-25T01:13:43.211Z",
+  "generatedAt": "2026-12-25T01:26:55.024Z",
+  "manifestUpdatedAt": "2026-12-25T01:26:49.302Z",
   "agencies": {
     "bok": {
       "filename": "bok.ics",
@@ -25,7 +25,7 @@
     },
     "fed": {
       "filename": "fed.ics",
-      "uploadedAt": "2026-12-22T03:17:25.234Z",
+      "uploadedAt": "2026-12-25T01:26:49.302Z",
       "available": true
     },
     "kostat": {
@@ -35,23 +35,23 @@
     }
   },
   "sync": {
-    "generatedAt": "2026-12-24T21:12:16.633Z",
+    "generatedAt": "2026-12-25T01:26:49.302Z",
     "window": {
-      "start": "2025-11-24",
-      "end": "2027-06-22"
+      "start": "2025-11-25",
+      "end": "2027-06-23"
     },
     "fred": {
       "success": true,
       "skipped": false,
       "partial": false,
-      "count": 275,
-      "sourceRecords": 275,
+      "count": 274,
+      "sourceRecords": 274,
       "failures": [],
       "error": null
     },
     "fed": {
-      "count": 490,
-      "changed": false,
+      "count": 489,
+      "changed": true,
       "skippedWrite": false,
       "filename": "fed.ics"
     },
@@ -61,7 +61,7 @@
       "error": null,
       "filename": "fed_speech.ics"
     },
-    "manifestChanged": false
+    "manifestChanged": true
   },
   "koreaSync": {
     "generatedAt": "2026-12-25T01:13:43.211Z",
@@ -110,12 +110,12 @@
   },
   "verification": {
     "forexFactory": {
-      "generatedAt": "2026-12-24T21:12:21.632Z",
+      "generatedAt": "2026-12-25T01:26:54.753Z",
       "status": "ok",
       "verificationSkippedReason": null,
       "counts": {
         "forexFactoryHighUsd": 4,
-        "appFedEvents": 490,
+        "appFedEvents": 489,
         "checked": 4,
         "mismatches": 0,
         "ignored": 0
@@ -123,10 +123,5 @@
       "feedErrors": []
     }
   },
-  "warnings": [
-    {
-      "code": "kr-sync-partial",
-      "message": "Korean data automation partially failed: moef, kostat."
-    }
-  ]
+  "warnings": []
 }
