@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T21:12:21.797Z",
-  "manifestUpdatedAt": "2026-12-24T21:11:23.153Z",
+  "generatedAt": "2026-12-25T01:14:16.337Z",
+  "manifestUpdatedAt": "2026-12-25T01:13:43.211Z",
   "agencies": {
     "bok": {
       "filename": "bok.ics",
-      "uploadedAt": "2026-12-21T00:20:48.568Z",
+      "uploadedAt": "2026-12-25T01:13:43.211Z",
       "available": true
     },
     "moef": {
@@ -64,28 +64,16 @@
     "manifestChanged": false
   },
   "koreaSync": {
-    "generatedAt": "2026-12-24T21:11:23.153Z",
+    "generatedAt": "2026-12-25T01:13:43.211Z",
     "window": {
-      "start": "2025-11-24",
-      "end": "2027-06-22"
+      "start": "2025-11-25",
+      "end": "2027-06-23"
     },
     "sources": {
-      "kostat": {
-        "success": true,
-        "count": 103,
-        "changed": false,
-        "skippedWrite": false,
-        "filename": "kostat.ics",
-        "meta": {
-          "year": 2026,
-          "preservedPastYears": 0
-        },
-        "error": null
-      },
       "bok": {
         "success": true,
-        "count": 187,
-        "changed": false,
+        "count": 186,
+        "changed": true,
         "skippedWrite": false,
         "filename": "bok.ics",
         "meta": {
@@ -100,15 +88,22 @@
         "error": null
       },
       "moef": {
-        "success": true,
-        "count": 143,
-        "changed": true,
-        "skippedWrite": false,
+        "success": false,
+        "count": 0,
+        "changed": false,
+        "skippedWrite": true,
         "filename": "moef.ics",
-        "meta": {
-          "months": 20
-        },
-        "error": null
+        "meta": null,
+        "error": "fetch failed"
+      },
+      "kostat": {
+        "success": false,
+        "count": 0,
+        "changed": false,
+        "skippedWrite": true,
+        "filename": "kostat.ics",
+        "meta": null,
+        "error": "fetch failed"
       }
     },
     "manifestChanged": true
@@ -128,5 +123,10 @@
       "feedErrors": []
     }
   },
-  "warnings": []
+  "warnings": [
+    {
+      "code": "kr-sync-partial",
+      "message": "Korean data automation partially failed: moef, kostat."
+    }
+  ]
 }
