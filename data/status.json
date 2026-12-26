@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T21:12:13.210Z",
+  "generatedAt": "2026-12-26T21:12:39.672Z",
   "manifestUpdatedAt": "2026-12-26T01:20:08.296Z",
   "agencies": {
     "bok": {
@@ -35,7 +35,7 @@
     }
   },
   "sync": {
-    "generatedAt": "2026-12-26T01:20:08.296Z",
+    "generatedAt": "2026-12-26T21:12:32.538Z",
     "window": {
       "start": "2025-11-26",
       "end": "2027-06-24"
@@ -51,7 +51,7 @@
     },
     "fed": {
       "count": 486,
-      "changed": true,
+      "changed": false,
       "skippedWrite": false,
       "filename": "fed.ics"
     },
@@ -61,7 +61,7 @@
       "error": null,
       "filename": "fed_speech.ics"
     },
-    "manifestChanged": true
+    "manifestChanged": false
   },
   "koreaSync": {
     "generatedAt": "2026-12-26T21:11:40.093Z",
@@ -110,7 +110,7 @@
   },
   "verification": {
     "forexFactory": {
-      "generatedAt": "2026-12-26T01:20:13.868Z",
+      "generatedAt": "2026-12-26T21:12:39.149Z",
       "status": "ok",
       "verificationSkippedReason": null,
       "counts": {
@@ -123,10 +123,5 @@
       "feedErrors": []
     }
   },
-  "warnings": [
-    {
-      "code": "kr-sync-partial",
-      "message": "Korean data automation partially failed: moef, kostat."
-    }
-  ]
+  "warnings": []
 }
