@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T01:20:14.127Z",
+  "generatedAt": "2026-12-26T21:12:13.210Z",
   "manifestUpdatedAt": "2026-12-26T01:20:08.296Z",
   "agencies": {
     "bok": {
@@ -64,28 +64,16 @@
     "manifestChanged": true
   },
   "koreaSync": {
-    "generatedAt": "2026-12-26T01:03:45.624Z",
+    "generatedAt": "2026-12-26T21:11:40.093Z",
     "window": {
       "start": "2025-11-26",
       "end": "2027-06-24"
     },
     "sources": {
-      "kostat": {
-        "success": true,
-        "count": 103,
-        "changed": false,
-        "skippedWrite": false,
-        "filename": "kostat.ics",
-        "meta": {
-          "year": 2026,
-          "preservedPastYears": 0
-        },
-        "error": null
-      },
       "bok": {
         "success": true,
         "count": 184,
-        "changed": true,
+        "changed": false,
         "skippedWrite": false,
         "filename": "bok.ics",
         "meta": {
@@ -100,18 +88,25 @@
         "error": null
       },
       "moef": {
-        "success": true,
-        "count": 142,
+        "success": false,
+        "count": 0,
         "changed": false,
-        "skippedWrite": false,
+        "skippedWrite": true,
         "filename": "moef.ics",
-        "meta": {
-          "months": 20
-        },
-        "error": null
+        "meta": null,
+        "error": "fetch failed"
+      },
+      "kostat": {
+        "success": false,
+        "count": 0,
+        "changed": false,
+        "skippedWrite": true,
+        "filename": "kostat.ics",
+        "meta": null,
+        "error": "fetch failed"
       }
     },
-    "manifestChanged": true
+    "manifestChanged": false
   },
   "verification": {
     "forexFactory": {
@@ -128,5 +123,10 @@
       "feedErrors": []
     }
   },
-  "warnings": []
+  "warnings": [
+    {
+      "code": "kr-sync-partial",
+      "message": "Korean data automation partially failed: moef, kostat."
+    }
+  ]
 }
