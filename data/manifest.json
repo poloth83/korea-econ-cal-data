@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T01:20:08.296Z",
+  "updatedAt": "2026-12-27T00:56:00.294Z",
   "agencies": {
     "bok": {
       "filename": "bok.ics",
@@ -20,7 +20,7 @@
     },
     "fed": {
       "filename": "fed.ics",
-      "uploadedAt": "2026-12-26T01:20:08.296Z"
+      "uploadedAt": "2026-12-27T00:56:00.294Z"
     },
     "kostat": {
       "filename": "kostat.ics",
