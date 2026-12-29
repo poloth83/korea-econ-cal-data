@@ -459,6 +459,27 @@ function generateBeigeBookEvents() {
   });
 }
 
+// FOMC 의사록은 금리결정일 3주(21일) 후 14:00 ET에 공개된다는 연준 공식 규칙으로 생성.
+// FRED에는 의사록 release가 없어 그동안 fed.ics에 빠져 있었고, 의사록 발표 주마다
+// FF 교차검증 mismatch로 발행이 막혔음(2026-10-07·11-18·12-30 모두 결정일+21일과 일치 확인).
+function generateFomcMinutesEvents() {
+  return FOMC_MEETINGS.map(m => {
+    const fomcUtc = new Date(m.decisionUtc);
+    const minDate = new Date(fomcUtc.getUTCFullYear(), fomcUtc.getUTCMonth(), fomcUtc.getUTCDate());
+    minDate.setDate(minDate.getDate() + 21);
+    const etDate = fmtKey(minDate);
+    const kst = etToKst(etDate, '14:00');
+    return {
+      id: `fomc_minutes_${m.year}_${m.meeting.replace(/[월\s]/g, '')}`,
+      agencyKey: 'fed',
+      date: kst.date,
+      time: kst.time,
+      title: `FOMC 의사록 (${m.meeting} 회의)`,
+      note: `${m.meeting} FOMC 금리결정 3주 후 · 14:00 ET`,
+    };
+  });
+}
+
 // FRED 이벤트 id(`fred_50_YYYY-MM-DD`)에서 NFP의 ET 발표일을 월별로 추출.
 // event.date는 KST 변환본이라 ET 기준일과 어긋날 수 있어 id 쪽을 쓴다.
 function nfpDatesByMonth(fredEvents) {
@@ -744,6 +765,7 @@ async function main() {
   const generatedFedEvents = dedupeSort([
     ...(fredResult.events || []),
     ...generateFomcEvents(),
+    ...generateFomcMinutesEvents(),
     ...generateBeigeBookEvents(),
     ...generateUsScheduledIndicators(startDate, endDate, nfpDatesByMonth(fredResult.events || []), umichDates),
   ]);
