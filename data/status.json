@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T03:36:46.828Z",
+  "generatedAt": "2026-12-29T03:46:14.614Z",
   "manifestUpdatedAt": "2026-12-29T01:30:14.324Z",
   "agencies": {
     "bok": {
@@ -35,7 +35,7 @@
     }
   },
   "sync": {
-    "generatedAt": "2026-12-29T01:30:14.324Z",
+    "generatedAt": "2026-12-29T03:46:10.501Z",
     "window": {
       "start": "2025-11-29",
       "end": "2027-06-27"
@@ -51,7 +51,7 @@
     },
     "fed": {
       "count": 500,
-      "changed": true,
+      "changed": false,
       "skippedWrite": false,
       "filename": "fed.ics"
     },
@@ -61,7 +61,7 @@
       "error": null,
       "filename": "fed_speech.ics"
     },
-    "manifestChanged": true
+    "manifestChanged": false
   },
   "koreaSync": {
     "generatedAt": "2026-12-29T03:36:23.901Z",
@@ -115,7 +115,7 @@
   },
   "verification": {
     "forexFactory": {
-      "generatedAt": "2026-12-29T01:30:29.193Z",
+      "generatedAt": "2026-12-29T03:46:14.287Z",
       "status": "ok",
       "verificationSkippedReason": null,
       "counts": {
