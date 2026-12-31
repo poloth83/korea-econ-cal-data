@@ -941,4 +941,409 @@ SUMMARY:[통계청] 2026년 12월 및 연간 소비자물가동향
 DESCRIPTION:국가데이터처 보도계획 · 담당: 물가동향과 · 08:00 KST
 LOCATION:Statistics Korea / National Data Office
 END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-01-04-16uyw78@korea-econ-cal-data
+DTSTAMP:20270104T030000Z
+DTSTART;TZID=Asia/Seoul:20270104T120000
+DTEND;TZID=Asia/Seoul:20270104T123000
+SUMMARY:[통계청] 2026년 11월 온라인쇼핑동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 서비스업동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-01-13-152z497@korea-econ-cal-data
+DTSTAMP:20270112T230000Z
+DTSTART;TZID=Asia/Seoul:20270113T080000
+DTEND;TZID=Asia/Seoul:20270113T083000
+SUMMARY:[통계청] 2026년 12월 및 연간 고용동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 고용통계과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-01-26-8x13oh@korea-econ-cal-data
+DTSTAMP:20270126T030000Z
+DTSTART;TZID=Asia/Seoul:20270126T120000
+DTEND;TZID=Asia/Seoul:20270126T123000
+SUMMARY:[통계청] 2026년 12월 국내인구이동통계
+DESCRIPTION:국가데이터처 보도계획 · 담당: 인구추계팀 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-01-26-170y0ky@korea-econ-cal-data
+DTSTAMP:20270126T030000Z
+DTSTART;TZID=Asia/Seoul:20270126T120000
+DTEND;TZID=Asia/Seoul:20270126T123000
+SUMMARY:[통계청] 2026년 국내인구이동통계 결과
+DESCRIPTION:국가데이터처 보도계획 · 담당: 인구추계팀 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-01-27-1shpef9@korea-econ-cal-data
+DTSTAMP:20270127T030000Z
+DTSTART;TZID=Asia/Seoul:20270127T120000
+DTEND;TZID=Asia/Seoul:20270127T123000
+SUMMARY:[통계청] 2026년 11월 인구동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 인구동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-01-28-133wdfq@korea-econ-cal-data
+DTSTAMP:20270128T030000Z
+DTSTART;TZID=Asia/Seoul:20270128T120000
+DTEND;TZID=Asia/Seoul:20270128T123000
+SUMMARY:[통계청] 2026년 양곡소비량조사 결과
+DESCRIPTION:국가데이터처 보도계획 · 담당: 농어업동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-01-29-b3exwo@korea-econ-cal-data
+DTSTAMP:20270128T230000Z
+DTSTART;TZID=Asia/Seoul:20270129T080000
+DTEND;TZID=Asia/Seoul:20270129T083000
+SUMMARY:[통계청] 2026년 12월 및 연간 산업활동동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 산업동향과/서비스업동향과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-02-01-1ueb3h0@korea-econ-cal-data
+DTSTAMP:20270201T030000Z
+DTSTART;TZID=Asia/Seoul:20270201T120000
+DTEND;TZID=Asia/Seoul:20270201T123000
+SUMMARY:[통계청] 2026년 12월 및 연간 온라인쇼핑동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 서비스업동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-02-02-ukki4o@korea-econ-cal-data
+DTSTAMP:20270201T230000Z
+DTSTART;TZID=Asia/Seoul:20270202T080000
+DTEND;TZID=Asia/Seoul:20270202T083000
+SUMMARY:[통계청] 2027년 1월 소비자물가동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 물가동향과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-02-16-gstqga@korea-econ-cal-data
+DTSTAMP:20270216T030000Z
+DTSTART;TZID=Asia/Seoul:20270216T120000
+DTEND;TZID=Asia/Seoul:20270216T123000
+SUMMARY:[통계청] 2027년 전국사업체조사 실시
+DESCRIPTION:국가데이터처 보도계획 · 담당: 경제총조사과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-02-17-ljhxp1@korea-econ-cal-data
+DTSTAMP:20270216T230000Z
+DTSTART;TZID=Asia/Seoul:20270217T080000
+DTEND;TZID=Asia/Seoul:20270217T083000
+SUMMARY:[통계청] 2027년 1월 고용동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 고용통계과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-02-24-159b900@korea-econ-cal-data
+DTSTAMP:20270224T030000Z
+DTSTART;TZID=Asia/Seoul:20270224T120000
+DTEND;TZID=Asia/Seoul:20270224T123000
+SUMMARY:[통계청] 2026년 12월 인구동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 인구동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-02-24-1i5qh7v@korea-econ-cal-data
+DTSTAMP:20270224T030000Z
+DTSTART;TZID=Asia/Seoul:20270224T120000
+DTEND;TZID=Asia/Seoul:20270224T123000
+SUMMARY:[통계청] 2026년 출생·사망통계(잠정)
+DESCRIPTION:국가데이터처 보도계획 · 담당: 인구동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-02-24-m3g8ma@korea-econ-cal-data
+DTSTAMP:20270224T030000Z
+DTSTART;TZID=Asia/Seoul:20270224T120000
+DTEND;TZID=Asia/Seoul:20270224T123000
+SUMMARY:[통계청] 2027년 1월 국내인구이동통계
+DESCRIPTION:국가데이터처 보도계획 · 담당: 인구추계팀 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-02-25-1nln8av@korea-econ-cal-data
+DTSTAMP:20270225T030000Z
+DTSTART;TZID=Asia/Seoul:20270225T120000
+DTEND;TZID=Asia/Seoul:20270225T123000
+SUMMARY:[통계청] 2026년 4/4분기 가계동향조사 결과(2026년 연간 지출 포함)
+DESCRIPTION:국가데이터처 보도계획 · 담당: 가계수지동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-03-03-12eo6j6@korea-econ-cal-data
+DTSTAMP:20270302T230000Z
+DTSTART;TZID=Asia/Seoul:20270303T080000
+DTEND;TZID=Asia/Seoul:20270303T083000
+SUMMARY:[통계청] 2027년 1월 산업활동동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 산업동향과/서비스업동향과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-03-04-q3e86@korea-econ-cal-data
+DTSTAMP:20270304T030000Z
+DTSTART;TZID=Asia/Seoul:20270304T120000
+DTEND;TZID=Asia/Seoul:20270304T123000
+SUMMARY:[통계청] 2027년 1월 온라인쇼핑동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 서비스업동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-03-05-8goi8n@korea-econ-cal-data
+DTSTAMP:20270304T230000Z
+DTSTART;TZID=Asia/Seoul:20270305T080000
+DTEND;TZID=Asia/Seoul:20270305T083000
+SUMMARY:[통계청] 2027년 2월 소비자물가동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 물가동향과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-03-17-ia501g@korea-econ-cal-data
+DTSTAMP:20270316T230000Z
+DTSTART;TZID=Asia/Seoul:20270317T080000
+DTEND;TZID=Asia/Seoul:20270317T083000
+SUMMARY:[통계청] 2027년 2월 고용동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 고용통계과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-03-18-19p1xhv@korea-econ-cal-data
+DTSTAMP:20270318T030000Z
+DTSTART;TZID=Asia/Seoul:20270318T120000
+DTEND;TZID=Asia/Seoul:20270318T123000
+SUMMARY:[통계청] 2026년 혼인·이혼통계
+DESCRIPTION:국가데이터처 보도계획 · 담당: 인구동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-03-24-3go3zn@korea-econ-cal-data
+DTSTAMP:20270324T030000Z
+DTSTART;TZID=Asia/Seoul:20270324T120000
+DTEND;TZID=Asia/Seoul:20270324T123000
+SUMMARY:[통계청] 2027년 1월 인구동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 인구동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-03-24-wippoj@korea-econ-cal-data
+DTSTAMP:20270324T030000Z
+DTSTART;TZID=Asia/Seoul:20270324T120000
+DTEND;TZID=Asia/Seoul:20270324T123000
+SUMMARY:[통계청] 2027년 2월 국내인구이동통계
+DESCRIPTION:국가데이터처 보도계획 · 담당: 인구추계팀 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-03-30-1o76i4m@korea-econ-cal-data
+DTSTAMP:20270330T030000Z
+DTSTART;TZID=Asia/Seoul:20270330T120000
+DTEND;TZID=Asia/Seoul:20270330T123000
+SUMMARY:[통계청] 2026년 4/4분기 및 2026년 연간 실질 지역내총생산(잠정)
+DESCRIPTION:국가데이터처 보도계획 · 담당: 소득통계과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-03-31-ugwxc7@korea-econ-cal-data
+DTSTAMP:20270330T230000Z
+DTSTART;TZID=Asia/Seoul:20270331T080000
+DTEND;TZID=Asia/Seoul:20270331T083000
+SUMMARY:[통계청] 2027년 2월 산업활동동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 산업동향과/서비스업동향과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-04-01-sbqrpt@korea-econ-cal-data
+DTSTAMP:20270401T030000Z
+DTSTART;TZID=Asia/Seoul:20270401T120000
+DTEND;TZID=Asia/Seoul:20270401T123000
+SUMMARY:[통계청] 2027년 2월 온라인쇼핑동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 서비스업동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-04-02-ipxtfq@korea-econ-cal-data
+DTSTAMP:20270401T230000Z
+DTSTART;TZID=Asia/Seoul:20270402T080000
+DTEND;TZID=Asia/Seoul:20270402T083000
+SUMMARY:[통계청] 2027년 3월 소비자물가동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 물가동향과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-04-14-jq6q4n@korea-econ-cal-data
+DTSTAMP:20270413T230000Z
+DTSTART;TZID=Asia/Seoul:20270414T080000
+DTEND;TZID=Asia/Seoul:20270414T083000
+SUMMARY:[통계청] 2027년 3월 고용동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 고용통계과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-04-28-cy163m@korea-econ-cal-data
+DTSTAMP:20270428T030000Z
+DTSTART;TZID=Asia/Seoul:20270428T120000
+DTEND;TZID=Asia/Seoul:20270428T123000
+SUMMARY:[통계청] 2027년 2월 인구동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 인구동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-04-28-1luuknk@korea-econ-cal-data
+DTSTAMP:20270428T030000Z
+DTSTART;TZID=Asia/Seoul:20270428T120000
+DTEND;TZID=Asia/Seoul:20270428T123000
+SUMMARY:[통계청] 2027년 3월 국내인구이동통계
+DESCRIPTION:국가데이터처 보도계획 · 담당: 인구추계팀 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-04-30-1q3s5d0@korea-econ-cal-data
+DTSTAMP:20270429T230000Z
+DTSTART;TZID=Asia/Seoul:20270430T080000
+DTEND;TZID=Asia/Seoul:20270430T083000
+SUMMARY:[통계청] 2027년 3월 산업활동동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 산업동향과/서비스업동향과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-05-04-1gqausl@korea-econ-cal-data
+DTSTAMP:20270503T230000Z
+DTSTART;TZID=Asia/Seoul:20270504T080000
+DTEND;TZID=Asia/Seoul:20270504T083000
+SUMMARY:[통계청] 2027년 4월 소비자물가동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 물가동향과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-05-04-12wnre0@korea-econ-cal-data
+DTSTAMP:20270504T030000Z
+DTSTART;TZID=Asia/Seoul:20270504T120000
+DTEND;TZID=Asia/Seoul:20270504T123000
+SUMMARY:[통계청] 2027년 3월 온라인쇼핑동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 서비스업동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-05-12-15kaa6m@korea-econ-cal-data
+DTSTAMP:20270511T230000Z
+DTSTART;TZID=Asia/Seoul:20270512T080000
+DTEND;TZID=Asia/Seoul:20270512T083000
+SUMMARY:[통계청] 2027년 4월 고용동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 고용통계과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-05-26-ebrint@korea-econ-cal-data
+DTSTAMP:20270526T030000Z
+DTSTART;TZID=Asia/Seoul:20270526T120000
+DTEND;TZID=Asia/Seoul:20270526T123000
+SUMMARY:[통계청] 2027년 3월 인구동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 인구동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-05-26-q7du0p@korea-econ-cal-data
+DTSTAMP:20270526T030000Z
+DTSTART;TZID=Asia/Seoul:20270526T120000
+DTEND;TZID=Asia/Seoul:20270526T123000
+SUMMARY:[통계청] 2027년 4월 국내인구이동통계
+DESCRIPTION:국가데이터처 보도계획 · 담당: 인구추계팀 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-05-27-1smmoug@korea-econ-cal-data
+DTSTAMP:20270527T030000Z
+DTSTART;TZID=Asia/Seoul:20270527T120000
+DTEND;TZID=Asia/Seoul:20270527T123000
+SUMMARY:[통계청] 2027년 1/4분기 가계동향조사 결과
+DESCRIPTION:국가데이터처 보도계획 · 담당: 가계수지동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-05-28-12zxj3u@korea-econ-cal-data
+DTSTAMP:20270528T030000Z
+DTSTART;TZID=Asia/Seoul:20270528T120000
+DTEND;TZID=Asia/Seoul:20270528T123000
+SUMMARY:[통계청] 2026년 농가 및 어가경제조사 결과
+DESCRIPTION:국가데이터처 보도계획 · 담당: 농어업동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-05-31-11smcvd@korea-econ-cal-data
+DTSTAMP:20270530T230000Z
+DTSTART;TZID=Asia/Seoul:20270531T080000
+DTEND;TZID=Asia/Seoul:20270531T083000
+SUMMARY:[통계청] 2027년 4월 산업활동동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 산업동향과/서비스업동향과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-06-01-2bu40b@korea-econ-cal-data
+DTSTAMP:20270601T030000Z
+DTSTART;TZID=Asia/Seoul:20270601T120000
+DTEND;TZID=Asia/Seoul:20270601T123000
+SUMMARY:[통계청] 2027년 4월 온라인쇼핑동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 서비스업동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-06-02-1mp2tac@korea-econ-cal-data
+DTSTAMP:20270601T230000Z
+DTSTART;TZID=Asia/Seoul:20270602T080000
+DTEND;TZID=Asia/Seoul:20270602T083000
+SUMMARY:[통계청] 2027년 5월 소비자물가동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 물가동향과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-06-09-mbj1ht@korea-econ-cal-data
+DTSTAMP:20270608T230000Z
+DTSTART;TZID=Asia/Seoul:20270609T080000
+DTEND;TZID=Asia/Seoul:20270609T083000
+SUMMARY:[통계청] 2027년 5월 고용동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 고용통계과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-06-23-1ago0xk@korea-econ-cal-data
+DTSTAMP:20270623T030000Z
+DTSTART;TZID=Asia/Seoul:20270623T120000
+DTEND;TZID=Asia/Seoul:20270623T123000
+SUMMARY:[통계청] 2027년 4월 인구동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 인구동향과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-06-23-99sxyu@korea-econ-cal-data
+DTSTAMP:20270623T030000Z
+DTSTART;TZID=Asia/Seoul:20270623T120000
+DTEND;TZID=Asia/Seoul:20270623T123000
+SUMMARY:[통계청] 2027년 5월 국내인구이동통계
+DESCRIPTION:국가데이터처 보도계획 · 담당: 인구추계팀 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-06-29-380v9l@korea-econ-cal-data
+DTSTAMP:20270629T030000Z
+DTSTART;TZID=Asia/Seoul:20270629T120000
+DTEND;TZID=Asia/Seoul:20270629T123000
+SUMMARY:[통계청] 2027년 1/4분기 실질 지역내총생산(잠정)
+DESCRIPTION:국가데이터처 보도계획 · 담당: 소득통계과 · 12:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
+BEGIN:VEVENT
+UID:kostat-2027-06-30-7s3jum@korea-econ-cal-data
+DTSTAMP:20270629T230000Z
+DTSTART;TZID=Asia/Seoul:20270630T080000
+DTEND;TZID=Asia/Seoul:20270630T083000
+SUMMARY:[통계청] 2027년 5월 산업활동동향
+DESCRIPTION:국가데이터처 보도계획 · 담당: 산업동향과/서비스업동향과 · 08:00 KST
+LOCATION:Statistics Korea / National Data Office
+END:VEVENT
 END:VCALENDAR

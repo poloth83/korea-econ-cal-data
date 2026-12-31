@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T12:35:53.424Z",
-  "manifestUpdatedAt": "2026-12-31T12:35:48.866Z",
+  "generatedAt": "2026-12-31T21:11:01.458Z",
+  "manifestUpdatedAt": "2026-12-31T21:10:45.560Z",
   "agencies": {
     "bok": {
       "filename": "bok.ics",
@@ -30,7 +30,7 @@
     },
     "kostat": {
       "filename": "kostat.ics",
-      "uploadedAt": "2026-11-19T02:28:51.390Z",
+      "uploadedAt": "2026-12-31T21:10:45.560Z",
       "available": true
     }
   },
@@ -67,7 +67,7 @@
     "manifestChanged": true
   },
   "koreaSync": {
-    "generatedAt": "2026-12-31T12:35:16.975Z",
+    "generatedAt": "2026-12-31T21:10:45.560Z",
     "window": {
       "start": "2025-12-01",
       "end": "2027-06-29"
@@ -75,13 +75,13 @@
     "sources": {
       "kostat": {
         "success": true,
-        "count": 103,
-        "changed": false,
+        "count": 148,
+        "changed": true,
         "skippedWrite": false,
         "filename": "kostat.ics",
         "meta": {
-          "year": 2026,
-          "preservedPastYears": 0
+          "year": 2027,
+          "preservedPastYears": 103
         },
         "error": null
       },
@@ -114,7 +114,7 @@
         "error": null
       }
     },
-    "manifestChanged": false
+    "manifestChanged": true
   },
   "verification": {
     "forexFactory": {
