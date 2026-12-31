@@ -98,6 +98,33 @@ const BLS_RELEASE_DATES = {
         '2027-07-16', '2027-08-13', '2027-09-17', '2027-10-19', '2027-11-16', '2027-12-16'],
 };
 
+// Census·BEA 공식 발표일 폴백 — BLS_RELEASE_DATES와 같은 방식(해당 release·월에 FRED가 없을
+// 때만 보충). 출처(2026-12-31 원본 확인): census.gov의 retail/release_schedule.html,
+// construction/soc/schedule.html, construction/c30/release.html, manufacturing/m3/release_schedule.html,
+// foreign-trade/reference/release_schedule.html, 그리고 bea.gov/news/schedule/next-year.
+// 95(M3)는 FRED와 동일하게 내구재 속보(8:30)+본보고서(10:00) 월 2건을 모두 수록.
+// 달력 기준 2027년은 전 지표 공백 없음(2028년 초로 넘어가는 참조월만 TBD). 매년 12월 갱신.
+const CENSUS_BEA_RELEASE_DATES = {
+  9: ['2027-01-15', '2027-02-17', '2027-03-16', '2027-04-16', '2027-05-14', '2027-06-16',
+      '2027-07-16', '2027-08-16', '2027-09-16', '2027-10-15', '2027-11-16', '2027-12-15'],
+  27: ['2027-01-20', '2027-02-18', '2027-03-17', '2027-04-20', '2027-05-18', '2027-06-17',
+       '2027-07-20', '2027-08-17', '2027-09-21', '2027-10-19', '2027-11-17', '2027-12-16'],
+  51: ['2027-01-07', '2027-02-04', '2027-03-09', '2027-04-06', '2027-05-05', '2027-06-09',
+       '2027-07-07', '2027-08-05', '2027-09-08', '2027-10-06', '2027-11-04', '2027-12-07'],
+  53: ['2027-01-28', '2027-02-25', '2027-03-31', '2027-04-29', '2027-05-27', '2027-06-25',
+       '2027-07-29', '2027-08-25', '2027-09-30', '2027-10-28', '2027-11-24', '2027-12-22'],
+  54: ['2027-01-28', '2027-02-25', '2027-03-31', '2027-04-29', '2027-05-27', '2027-06-25',
+       '2027-07-29', '2027-08-25', '2027-09-30', '2027-10-28', '2027-11-24', '2027-12-22'],
+  95: ['2027-01-07', '2027-01-27', '2027-02-03', '2027-02-25', '2027-03-04', '2027-03-25',
+       '2027-04-02', '2027-04-27', '2027-05-04', '2027-05-27', '2027-06-03', '2027-06-25',
+       '2027-07-02', '2027-07-28', '2027-08-03', '2027-08-25', '2027-09-02', '2027-09-27',
+       '2027-10-04', '2027-10-27', '2027-11-03', '2027-11-24', '2027-12-02', '2027-12-22'],
+  97: ['2027-01-27', '2027-02-24', '2027-03-23', '2027-04-23', '2027-05-25', '2027-06-24',
+       '2027-07-26', '2027-08-24', '2027-09-24', '2027-10-26', '2027-11-24', '2027-12-22'],
+  229: ['2027-01-04', '2027-02-01', '2027-03-01', '2027-04-01', '2027-05-03', '2027-06-01',
+        '2027-07-01', '2027-08-02', '2027-09-01', '2027-10-01', '2027-11-01', '2027-12-01'],
+};
+
 const FRED_RELEASES = [
   { id: 9, name: 'Advance Monthly Sales for Retail and Food Services', title: '미국 소매판매', timeEt: '08:30' },
   { id: 10, name: 'Consumer Price Index', title: '미국 CPI', timeEt: '08:30' },
@@ -402,22 +429,23 @@ async function fetchFredEvents() {
     }
   }
 
-  // FRED에 없는 release·월만 BLS 공식 일정으로 보충. id를 fred_* 와 같게 맞춰
+  // FRED에 없는 release·월만 BLS·Census·BEA 공식 일정으로 보충. id를 fred_* 와 같게 맞춰
   // FRED가 나중에 같은 날짜를 올려도 dedupe로 중복이 안 생기고, ADP가 fred_50_ id에서
   // NFP 날짜를 역산하는 것(nfpDatesByMonth)도 그대로 동작한다.
   // FRED 전면 장애(0건) 판정은 보충 전 레코드 수로 해야 '쓰기 생략' 보호가 유지됨.
   const fredRecordCount = allRecords.length;
   const coveredMonths = new Set(allRecords.map(r => `${r.release_id}_${String(r.date).slice(0, 7)}`));
-  let blsFallbackCount = 0;
-  for (const [relIdStr, blsDates] of Object.entries(BLS_RELEASE_DATES)) {
+  let officialFallbackCount = 0;
+  const officialDates = { ...BLS_RELEASE_DATES, ...CENSUS_BEA_RELEASE_DATES };
+  for (const [relIdStr, dates] of Object.entries(officialDates)) {
     const relId = Number(relIdStr);
     const releaseMeta = FRED_RELEASES.find(r => r.id === relId);
     if (!releaseMeta) continue;
-    for (const date of blsDates) {
+    for (const date of dates) {
       if (date < start || date > end) continue;
       if (coveredMonths.has(`${relId}_${date.slice(0, 7)}`)) continue;
       allRecords.push({ date, release_id: relId, release_name: releaseMeta.name, releaseMeta });
-      blsFallbackCount += 1;
+      officialFallbackCount += 1;
     }
   }
 
@@ -445,7 +473,7 @@ async function fetchFredEvents() {
       events: [],
       count: 0,
       sourceRecords: 0,
-      blsFallbackCount: 0,
+      officialFallbackCount: 0,
       failures,
       error: failures.length > 0 ? `${failures.length} FRED release(s) failed` : 'No FRED release dates returned',
     };
@@ -457,7 +485,7 @@ async function fetchFredEvents() {
     events,
     count: events.length,
     sourceRecords: fredRecordCount,
-    blsFallbackCount,
+    officialFallbackCount,
     failures,
     error: failures.length > 0 ? `${failures.length} FRED release(s) failed` : null,
   };
@@ -788,7 +816,7 @@ async function main() {
     partial: !!fredResult.partial,
     count: fredResult.count || 0,
     sourceRecords: fredResult.sourceRecords || 0,
-    blsFallback: fredResult.blsFallbackCount || 0,
+    officialFallback: fredResult.officialFallbackCount || 0,
     failures: fredResult.failures || [],
     error: fredResult.error || null,
   };
