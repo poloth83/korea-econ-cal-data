@@ -4623,6 +4623,15 @@ DESCRIPTION:University of Michigan Surveys of Consumers (Final) · 10:00 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:cb_conf_2027-06-29@korea-econ-cal-data
+DTSTAMP:20270629T140000Z
+DTSTART;TZID=Asia/Seoul:20270629T230000
+DTEND;TZID=Asia/Seoul:20270630T000000
+SUMMARY:CB 소비자신뢰지수
+DESCRIPTION:Conference Board Consumer Confidence Index · 10:00 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:fomc_minutes_2027_6@korea-econ-cal-data
 DTSTAMP:20270630T180000Z
 DTSTART;TZID=Asia/Seoul:20270701T030000
