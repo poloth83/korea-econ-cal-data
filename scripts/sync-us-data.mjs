@@ -79,6 +79,25 @@ const CB_CONF_RELEASE_DATES = {
   '2026-12': '2026-12-22',
 };
 
+// BLS 공식 발표일 폴백 (FRED release_id → 'YYYY-MM-DD' 목록). FRED는 익년 일정을 연초에야
+// 올려서(2026-12-31 확인: 2027년 NFP·CPI·PPI·JOLTS·수출입물가 전부 0건) 연말~연초 윈도우에
+// 구멍이 생김. 해당 release·월에 FRED 날짜가 없을 때만 보충하므로 FRED가 올라오면 자동으로
+// 비켜남. 출처: bls.gov/schedule/news_release/{empsit,cpi,ppi,jolts,ximpim}.htm (2026-12-31
+// 원본 확인). JOLTS는 발표가 월 2회이거나 없는 달도 있음(4·7·9월 없음 — BLS 공식 그대로).
+// 매년 12월 BLS가 익년 일정을 게시하면 여기에 1년치를 추가할 것.
+const BLS_RELEASE_DATES = {
+  50: ['2027-01-08', '2027-02-05', '2027-03-05', '2027-04-02', '2027-05-07', '2027-06-04',
+       '2027-07-02', '2027-08-06', '2027-09-03', '2027-10-08', '2027-11-05', '2027-12-03'],
+  10: ['2027-01-13', '2027-02-11', '2027-03-10', '2027-04-13', '2027-05-12', '2027-06-10',
+       '2027-07-14', '2027-08-11', '2027-09-14', '2027-10-14', '2027-11-10', '2027-12-10'],
+  46: ['2027-01-14', '2027-02-12', '2027-03-12', '2027-04-14', '2027-05-13', '2027-06-11',
+       '2027-07-15', '2027-08-10', '2027-09-10', '2027-10-15', '2027-11-12', '2027-12-15'],
+  192: ['2027-01-05', '2027-02-02', '2027-03-09', '2027-03-30', '2027-05-04', '2027-06-02',
+        '2027-06-29', '2027-08-03', '2027-08-31', '2027-10-05', '2027-11-02', '2027-12-01'],
+  188: ['2027-01-15', '2027-02-17', '2027-03-17', '2027-04-16', '2027-05-14', '2027-06-16',
+        '2027-07-16', '2027-08-13', '2027-09-17', '2027-10-19', '2027-11-16', '2027-12-16'],
+};
+
 const FRED_RELEASES = [
   { id: 9, name: 'Advance Monthly Sales for Retail and Food Services', title: '미국 소매판매', timeEt: '08:30' },
   { id: 10, name: 'Consumer Price Index', title: '미국 CPI', timeEt: '08:30' },
@@ -383,6 +402,25 @@ async function fetchFredEvents() {
     }
   }
 
+  // FRED에 없는 release·월만 BLS 공식 일정으로 보충. id를 fred_* 와 같게 맞춰
+  // FRED가 나중에 같은 날짜를 올려도 dedupe로 중복이 안 생기고, ADP가 fred_50_ id에서
+  // NFP 날짜를 역산하는 것(nfpDatesByMonth)도 그대로 동작한다.
+  // FRED 전면 장애(0건) 판정은 보충 전 레코드 수로 해야 '쓰기 생략' 보호가 유지됨.
+  const fredRecordCount = allRecords.length;
+  const coveredMonths = new Set(allRecords.map(r => `${r.release_id}_${String(r.date).slice(0, 7)}`));
+  let blsFallbackCount = 0;
+  for (const [relIdStr, blsDates] of Object.entries(BLS_RELEASE_DATES)) {
+    const relId = Number(relIdStr);
+    const releaseMeta = FRED_RELEASES.find(r => r.id === relId);
+    if (!releaseMeta) continue;
+    for (const date of blsDates) {
+      if (date < start || date > end) continue;
+      if (coveredMonths.has(`${relId}_${date.slice(0, 7)}`)) continue;
+      allRecords.push({ date, release_id: relId, release_name: releaseMeta.name, releaseMeta });
+      blsFallbackCount += 1;
+    }
+  }
+
   const events = allRecords.map(rd => {
     const release = rd.releaseMeta || {};
     const releaseName = rd.release_name || release.name || '';
@@ -400,13 +438,14 @@ async function fetchFredEvents() {
     };
   }).filter(Boolean);
 
-  if (allRecords.length === 0) {
+  if (fredRecordCount === 0) {
     return {
       success: false,
       partial: false,
       events: [],
       count: 0,
       sourceRecords: 0,
+      blsFallbackCount: 0,
       failures,
       error: failures.length > 0 ? `${failures.length} FRED release(s) failed` : 'No FRED release dates returned',
     };
@@ -417,7 +456,8 @@ async function fetchFredEvents() {
     partial: failures.length > 0,
     events,
     count: events.length,
-    sourceRecords: allRecords.length,
+    sourceRecords: fredRecordCount,
+    blsFallbackCount,
     failures,
     error: failures.length > 0 ? `${failures.length} FRED release(s) failed` : null,
   };
@@ -748,6 +788,7 @@ async function main() {
     partial: !!fredResult.partial,
     count: fredResult.count || 0,
     sourceRecords: fredResult.sourceRecords || 0,
+    blsFallback: fredResult.blsFallbackCount || 0,
     failures: fredResult.failures || [],
     error: fredResult.error || null,
   };
