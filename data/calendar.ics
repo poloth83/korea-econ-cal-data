@@ -9281,6 +9281,15 @@ DESCRIPTION:Advance Monthly Sales for Retail and Food Services · 08:30 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:fred_13_2027-01-15@korea-econ-cal-data
+DTSTAMP:20270115T141500Z
+DTSTART;TZID=Asia/Seoul:20270115T231500
+DTEND;TZID=Asia/Seoul:20270116T001500
+SUMMARY:미국 산업생산
+DESCRIPTION:G.17 Industrial Production and Capacity Utilization · 09:15 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:moef-2027-01-18-cxvxis@korea-econ-cal-data
 DTSTAMP:20270118T020000Z
 DTSTART;TZID=Asia/Seoul:20270118T110000
@@ -10093,6 +10102,15 @@ DESCRIPTION:Advance Monthly Sales for Retail and Food Services · 08:30 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:fred_13_2027-02-17@korea-econ-cal-data
+DTSTAMP:20270217T141500Z
+DTSTART;TZID=Asia/Seoul:20270217T231500
+DTEND;TZID=Asia/Seoul:20270218T001500
+SUMMARY:미국 산업생산
+DESCRIPTION:G.17 Industrial Production and Capacity Utilization · 09:15 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-17-week-bill-2027-02-17@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270217T163000Z
@@ -10796,6 +10814,15 @@ DTEND;TZID=Asia/Seoul:20270315T113000
 SUMMARY:[국고채 입찰] 10년물
 DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결과발표 통상 11:00 KST
 LOCATION:Ministry of Economy and Finance
+END:VEVENT
+BEGIN:VEVENT
+UID:fred_13_2027-03-15@korea-econ-cal-data
+DTSTAMP:20270315T131500Z
+DTSTART;TZID=Asia/Seoul:20270315T221500
+DTEND;TZID=Asia/Seoul:20270315T231500
+SUMMARY:미국 산업생산
+DESCRIPTION:G.17 Industrial Production and Capacity Utilization · 09:15 ET
+LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
 UID:ust-13-week-bill-2027-03-15@korea-econ-cal-data
@@ -11656,6 +11683,15 @@ DESCRIPTION:Unemployment Insurance Weekly Claims Report · 08:30 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:fred_13_2027-04-15@korea-econ-cal-data
+DTSTAMP:20270415T131500Z
+DTSTART;TZID=Asia/Seoul:20270415T221500
+DTEND;TZID=Asia/Seoul:20270415T231500
+SUMMARY:미국 산업생산
+DESCRIPTION:G.17 Industrial Production and Capacity Utilization · 09:15 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:ust-4-week-bill-2027-04-15@korea-econ-cal-data
 DTSTAMP:20261122T055600Z
 DTSTART:20270415T153000Z
@@ -12336,6 +12372,15 @@ DESCRIPTION:기획재정부 국채시장 월간 발행일정 · 국고채 · 결
 LOCATION:Ministry of Economy and Finance
 END:VEVENT
 BEGIN:VEVENT
+UID:fred_13_2027-05-17@korea-econ-cal-data
+DTSTAMP:20270517T131500Z
+DTSTART;TZID=Asia/Seoul:20270517T221500
+DTEND;TZID=Asia/Seoul:20270517T231500
+SUMMARY:미국 산업생산
+DESCRIPTION:G.17 Industrial Production and Capacity Utilization · 09:15 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:bok-2027-05-18-j7aipt@korea-econ-cal-data
 DTSTAMP:20270517T210000Z
 DTSTART;TZID=Asia/Seoul:20270518T060000
@@ -12828,6 +12873,15 @@ DTSTART;TZID=Asia/Seoul:20270616T213000
 DTEND;TZID=Asia/Seoul:20270616T223000
 SUMMARY:미국 소매판매
 DESCRIPTION:Advance Monthly Sales for Retail and Food Services · 08:30 ET
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
+UID:fred_13_2027-06-16@korea-econ-cal-data
+DTSTAMP:20270616T131500Z
+DTSTART;TZID=Asia/Seoul:20270616T221500
+DTEND;TZID=Asia/Seoul:20270616T231500
+SUMMARY:미국 산업생산
+DESCRIPTION:G.17 Industrial Production and Capacity Utilization · 09:15 ET
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
