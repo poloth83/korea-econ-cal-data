@@ -76,6 +76,15 @@ if (syncReport?.fred?.skipped) {
     message: `FRED releases failed during automation: ${syncReport.fred.error || 'unknown error'}`,
   });
 }
+if (Array.isArray(syncReport?.fred?.officialMismatches) && syncReport.fred.officialMismatches.length > 0) {
+  const detail = syncReport.fred.officialMismatches
+    .map(m => `${m.title} ${m.month} (official ${m.official.join('/')} vs FRED ${m.fred.join('/')})`)
+    .join('; ');
+  warnings.push({
+    code: 'official-schedule-mismatch',
+    message: `FRED release dates disagree with the agency's official schedule: ${detail}. Re-check the agency's official page before trusting either side.`,
+  });
+}
 if (ffReport?.status === 'mismatch') {
   warnings.push({
     code: 'forexfactory-mismatch',

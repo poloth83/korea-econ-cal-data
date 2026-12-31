@@ -125,6 +125,13 @@ const CENSUS_BEA_RELEASE_DATES = {
         '2027-07-01', '2027-08-02', '2027-09-01', '2027-10-01', '2027-11-01', '2027-12-01'],
 };
 
+// 연준 G.17(산업생산) 공식 발표일 폴백 — 같은 방식. 2027년 12개월 전부 수록, 공백 없음.
+// 출처: federalreserve.gov/releases/g17/release_dates.htm (2026-12-31 원본 확인).
+const G17_RELEASE_DATES = {
+  13: ['2027-01-15', '2027-02-17', '2027-03-15', '2027-04-15', '2027-05-17', '2027-06-16',
+       '2027-07-16', '2027-08-17', '2027-09-16', '2027-10-18', '2027-11-17', '2027-12-16'],
+};
+
 const FRED_RELEASES = [
   { id: 9, name: 'Advance Monthly Sales for Retail and Food Services', title: '미국 소매판매', timeEt: '08:30' },
   { id: 10, name: 'Consumer Price Index', title: '미국 CPI', timeEt: '08:30' },
@@ -429,23 +436,57 @@ async function fetchFredEvents() {
     }
   }
 
-  // FRED에 없는 release·월만 BLS·Census·BEA 공식 일정으로 보충. id를 fred_* 와 같게 맞춰
+  // FRED에 없는 release·월만 BLS·Census·BEA·연준 공식 일정으로 보충. id를 fred_* 와 같게 맞춰
   // FRED가 나중에 같은 날짜를 올려도 dedupe로 중복이 안 생기고, ADP가 fred_50_ id에서
   // NFP 날짜를 역산하는 것(nfpDatesByMonth)도 그대로 동작한다.
+  // FRED가 올린 release·월은 보충 대신 공식 표와 교차검증한다: 완전 일치면 통과, FRED가 일부
+  // 발표만 올린 달(월 2회 지표 등)은 빠진 발표만 보충, 날짜가 어긋나면 어느 쪽이 맞는지
+  // 자동으로 정하지 않고 officialMismatches로 보고만 한다(FRED 이벤트는 그대로 방출됨 —
+  // 사람이 기관 공식 페이지를 재확인해 표를 고치거나 FRED 반영을 기다릴 것).
   // FRED 전면 장애(0건) 판정은 보충 전 레코드 수로 해야 '쓰기 생략' 보호가 유지됨.
   const fredRecordCount = allRecords.length;
-  const coveredMonths = new Set(allRecords.map(r => `${r.release_id}_${String(r.date).slice(0, 7)}`));
+  const fredMonthDates = new Map();
+  for (const r of allRecords) {
+    const key = `${r.release_id}_${String(r.date).slice(0, 7)}`;
+    if (!fredMonthDates.has(key)) fredMonthDates.set(key, new Set());
+    fredMonthDates.get(key).add(String(r.date));
+  }
   let officialFallbackCount = 0;
-  const officialDates = { ...BLS_RELEASE_DATES, ...CENSUS_BEA_RELEASE_DATES };
+  let officialChecked = 0;
+  const officialMismatches = [];
+  const officialDates = { ...BLS_RELEASE_DATES, ...CENSUS_BEA_RELEASE_DATES, ...G17_RELEASE_DATES };
   for (const [relIdStr, dates] of Object.entries(officialDates)) {
     const relId = Number(relIdStr);
     const releaseMeta = FRED_RELEASES.find(r => r.id === relId);
     if (!releaseMeta) continue;
+    const byMonth = new Map();
     for (const date of dates) {
       if (date < start || date > end) continue;
-      if (coveredMonths.has(`${relId}_${date.slice(0, 7)}`)) continue;
-      allRecords.push({ date, release_id: relId, release_name: releaseMeta.name, releaseMeta });
-      officialFallbackCount += 1;
+      const monthKey = date.slice(0, 7);
+      if (!byMonth.has(monthKey)) byMonth.set(monthKey, []);
+      byMonth.get(monthKey).push(date);
+    }
+    for (const [monthKey, officialMonth] of byMonth) {
+      const fredSet = fredMonthDates.get(`${relId}_${monthKey}`);
+      if (fredSet) {
+        officialChecked += 1;
+        const fredOnly = [...fredSet].filter(d => !officialMonth.includes(d));
+        if (fredOnly.length > 0) {
+          officialMismatches.push({
+            releaseId: relId,
+            title: releaseMeta.title,
+            month: monthKey,
+            official: officialMonth,
+            fred: [...fredSet].sort(),
+          });
+          continue; // 불일치 달은 보충하지 않음 (인접일 중복 이벤트 방지)
+        }
+      }
+      const toAdd = fredSet ? officialMonth.filter(d => !fredSet.has(d)) : officialMonth;
+      for (const date of toAdd) {
+        allRecords.push({ date, release_id: relId, release_name: releaseMeta.name, releaseMeta });
+        officialFallbackCount += 1;
+      }
     }
   }
 
@@ -474,6 +515,8 @@ async function fetchFredEvents() {
       count: 0,
       sourceRecords: 0,
       officialFallbackCount: 0,
+      officialChecked: 0,
+      officialMismatches: [],
       failures,
       error: failures.length > 0 ? `${failures.length} FRED release(s) failed` : 'No FRED release dates returned',
     };
@@ -486,6 +529,8 @@ async function fetchFredEvents() {
     count: events.length,
     sourceRecords: fredRecordCount,
     officialFallbackCount,
+    officialChecked,
+    officialMismatches,
     failures,
     error: failures.length > 0 ? `${failures.length} FRED release(s) failed` : null,
   };
@@ -817,6 +862,8 @@ async function main() {
     count: fredResult.count || 0,
     sourceRecords: fredResult.sourceRecords || 0,
     officialFallback: fredResult.officialFallbackCount || 0,
+    officialChecked: fredResult.officialChecked || 0,
+    officialMismatches: fredResult.officialMismatches || [],
     failures: fredResult.failures || [],
     error: fredResult.error || null,
   };
