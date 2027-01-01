@@ -8888,6 +8888,15 @@ DESCRIPTION:국가데이터처 보도계획 · 담당: 서비스업동향과 · 
 LOCATION:Statistics Korea / National Data Office
 END:VEVENT
 BEGIN:VEVENT
+UID:fed_speech_2027-01-04_4_PanelDiscussionGovernorM@korea-econ-cal-data
+DTSTAMP:20270104T130000Z
+DTSTART;TZID=Asia/Seoul:20270104T220000
+DTEND;TZID=Asia/Seoul:20270104T230000
+SUMMARY:Barr 패널토론
+DESCRIPTION:At the 2027 Allied Social Science Associations Meeting\, hosted by the American Economic Association (AEA)\, Washington\, D.C. · 8:00 a.m. ET · Panel Discussion - Governor Michael S. Barr
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:spg_mfg_final_2027-01-04@korea-econ-cal-data
 DTSTAMP:20270104T144500Z
 DTSTART;TZID=Asia/Seoul:20270104T234500
@@ -8935,6 +8944,15 @@ LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
 END:VEVENT
 BEGIN:VEVENT
+UID:fed_speech_2027-01-04_4_PanelDiscussionGovernorL@korea-econ-cal-data
+DTSTAMP:20270104T193000Z
+DTSTART;TZID=Asia/Seoul:20270105T043000
+DTEND;TZID=Asia/Seoul:20270105T053000
+SUMMARY:Cook 패널토론
+DESCRIPTION:At the National Association for Business Economics (NABE) Panel: &quot\;The AI-Augmented Economist: How Generative AI Is Transforming the Practice of Economics\,&quot\; Washington\, D.C. · 2:30 p.m. ET · Panel Discussion - Governor Lisa D. Cook
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:moef-2027-01-05-12vazb2@korea-econ-cal-data
 DTSTAMP:20270105T020000Z
 DTSTART;TZID=Asia/Seoul:20270105T110000
@@ -8972,6 +8990,15 @@ DESCRIPTION:ADP National Employment Report · 8:15 ET · 고용지표(NFP) 직�
 LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
+UID:fed_speech_2027-01-06_6_SpeechViceChairPhilipNJe@korea-econ-cal-data
+DTSTAMP:20270106T142500Z
+DTSTART;TZID=Asia/Seoul:20270106T232500
+DTEND;TZID=Asia/Seoul:20270107T002500
+SUMMARY:Jefferson 연설
+DESCRIPTION:At the Federal Reserve Day-After Conference on Financial Markets and Institutions\, Washington\, D.C. · 9:25 a.m. ET · Speech - Vice Chair Philip N. Jefferson
+LOCATION:United States
+END:VEVENT
+BEGIN:VEVENT
 UID:spg_svc_final_2027-01-06@korea-econ-cal-data
 DTSTAMP:20270106T144500Z
 DTSTART;TZID=Asia/Seoul:20270106T234500
@@ -8998,6 +9025,15 @@ SUMMARY:미국 17주 T-Bill 입찰
 DESCRIPTION:발표 2027-01-05 · 결제 2027-01-12 · 11:30 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:fed_speech_2027-01-06_6_DiscussionViceChairforSu@korea-econ-cal-data
+DTSTAMP:20270106T220000Z
+DTSTART;TZID=Asia/Seoul:20270107T070000
+DTEND;TZID=Asia/Seoul:20270107T080000
+SUMMARY:Bowman 토론
+DESCRIPTION:At the California Bankers Association&#8217\;s 2027 Bank Presidents Seminar (virtual) · 5:00 p.m. ET · Discussion - Vice Chair for Supervision Michelle W. Bowman
+LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
 UID:bok-2027-01-07-1wy8cic@korea-econ-cal-data
@@ -9063,6 +9099,15 @@ SUMMARY:미국 8주 T-Bill 입찰
 DESCRIPTION:발표 2027-01-05 · 결제 2027-01-12 · 11:30 ET
 LOCATION:US Department of Treasury
 URL:https://www.treasurydirect.gov/auctions/upcoming/
+END:VEVENT
+BEGIN:VEVENT
+UID:fed_speech_2027-01-07_7_SpeechViceChairPhilipNJe@korea-econ-cal-data
+DTSTAMP:20270107T170000Z
+DTSTART;TZID=Asia/Seoul:20270108T020000
+DTEND;TZID=Asia/Seoul:20270108T030000
+SUMMARY:Jefferson 연설
+DESCRIPTION:At the Senior Loan Officer Opinion Survey (SLOOS) 60th Anniversary Conference\, Washington\, D.C. · 12:00 p.m. ET · Speech - Vice Chair Philip N. Jefferson
+LOCATION:United States
 END:VEVENT
 BEGIN:VEVENT
 UID:bok-2027-01-08-11esemu@korea-econ-cal-data
