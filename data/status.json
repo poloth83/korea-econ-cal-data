@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T21:11:24.589Z",
-  "manifestUpdatedAt": "2026-12-31T21:10:45.560Z",
+  "generatedAt": "2027-01-01T01:52:08.757Z",
+  "manifestUpdatedAt": "2027-01-01T01:51:47.718Z",
   "agencies": {
     "bok": {
       "filename": "bok.ics",
@@ -30,7 +30,7 @@
     },
     "kostat": {
       "filename": "kostat.ics",
-      "uploadedAt": "2026-12-31T21:10:45.560Z",
+      "uploadedAt": "2027-01-01T01:51:47.718Z",
       "available": true
     }
   },
@@ -67,15 +67,15 @@
     "manifestChanged": false
   },
   "koreaSync": {
-    "generatedAt": "2026-12-31T21:10:45.560Z",
+    "generatedAt": "2027-01-01T01:51:47.718Z",
     "window": {
       "start": "2025-12-01",
-      "end": "2027-06-29"
+      "end": "2027-06-30"
     },
     "sources": {
       "kostat": {
         "success": true,
-        "count": 148,
+        "count": 149,
         "changed": true,
         "skippedWrite": false,
         "filename": "kostat.ics",
