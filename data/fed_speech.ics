@@ -15,15 +15,6 @@ DTSTART:19700101T000000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fed_speech_2025-12-01_1_SpeechChairJeromeHPowell@korea-econ-cal-data
-DTSTAMP:20251202T010000Z
-DTSTART;TZID=Asia/Seoul:20251202T100000
-DTEND;TZID=Asia/Seoul:20251202T110000
-SUMMARY:Powell 연설
-DESCRIPTION:At the Hoover Institution&#8217\;s George P. Shultz Memorial Lecture Series: George Shultz and Economic Policy\, Stanford\, Calif. · 8:00 p.m. ET · Speech - Chair Jerome H. Powell
-LOCATION:United States
-END:VEVENT
-BEGIN:VEVENT
 UID:fed_speech_2025-12-02_2_TestimonyViceChairforSup@korea-econ-cal-data
 DTSTAMP:20251202T150000Z
 DTSTART;TZID=Asia/Seoul:20251203T000000

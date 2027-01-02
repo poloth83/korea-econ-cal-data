@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T01:56:18.225Z",
-  "manifestUpdatedAt": "2027-01-01T01:56:21.880Z",
+  "generatedAt": "2027-01-02T02:01:12.812Z",
+  "manifestUpdatedAt": "2027-01-02T02:01:06.356Z",
   "agencies": {
     "bok": {
       "filename": "bok.ics",
@@ -20,12 +20,12 @@
     },
     "fed_speech": {
       "filename": "fed_speech.ics",
-      "uploadedAt": "2027-01-01T01:56:21.880Z",
+      "uploadedAt": "2027-01-02T02:01:06.356Z",
       "available": true
     },
     "fed": {
       "filename": "fed.ics",
-      "uploadedAt": "2026-12-31T12:35:48.866Z",
+      "uploadedAt": "2027-01-02T02:01:06.356Z",
       "available": true
     },
     "kostat": {
@@ -35,36 +35,36 @@
     }
   },
   "sync": {
-    "generatedAt": "2027-01-01T21:11:14.846Z",
+    "generatedAt": "2027-01-02T02:01:06.356Z",
     "window": {
-      "start": "2025-12-01",
-      "end": "2027-06-30"
+      "start": "2025-12-02",
+      "end": "2027-07-01"
     },
     "fred": {
       "success": true,
       "skipped": false,
       "partial": false,
-      "count": 386,
-      "sourceRecords": 295,
-      "officialFallback": 91,
+      "count": 388,
+      "sourceRecords": 296,
+      "officialFallback": 92,
       "officialChecked": 0,
       "officialMismatches": [],
       "failures": [],
       "error": null
     },
     "fed": {
-      "count": 617,
-      "changed": false,
+      "count": 620,
+      "changed": true,
       "skippedWrite": false,
       "filename": "fed.ics"
     },
     "fedSpeech": {
-      "count": 135,
-      "changed": false,
+      "count": 134,
+      "changed": true,
       "error": null,
       "filename": "fed_speech.ics"
     },
-    "manifestChanged": false
+    "manifestChanged": true
   },
   "koreaSync": {
     "generatedAt": "2027-01-02T01:55:45.068Z",
@@ -113,12 +113,12 @@
   },
   "verification": {
     "forexFactory": {
-      "generatedAt": "2027-01-01T21:11:19.618Z",
+      "generatedAt": "2027-01-02T02:01:12.370Z",
       "status": "ok",
       "verificationSkippedReason": null,
       "counts": {
         "forexFactoryHighUsd": 2,
-        "appFedEvents": 617,
+        "appFedEvents": 620,
         "checked": 1,
         "mismatches": 0,
         "ignored": 1
@@ -126,10 +126,5 @@
       "feedErrors": []
     }
   },
-  "warnings": [
-    {
-      "code": "kr-sync-partial",
-      "message": "Korean data automation partially failed: moef, kostat."
-    }
-  ]
+  "warnings": []
 }

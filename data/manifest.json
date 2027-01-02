@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T01:56:21.880Z",
+  "updatedAt": "2027-01-02T02:01:06.356Z",
   "agencies": {
     "bok": {
       "filename": "bok.ics",
@@ -16,11 +16,11 @@
     },
     "fed_speech": {
       "filename": "fed_speech.ics",
-      "uploadedAt": "2027-01-01T01:56:21.880Z"
+      "uploadedAt": "2027-01-02T02:01:06.356Z"
     },
     "fed": {
       "filename": "fed.ics",
-      "uploadedAt": "2026-12-31T12:35:48.866Z"
+      "uploadedAt": "2027-01-02T02:01:06.356Z"
     },
     "kostat": {
       "filename": "kostat.ics",
